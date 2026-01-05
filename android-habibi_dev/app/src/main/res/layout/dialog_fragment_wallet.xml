@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/llContainer"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_top_radius_background"
+    android:orientation="vertical"
+    android:layout_marginBottom="10dp">
+
+    <!-- 充值按钮 -->
+    <TextView
+        android:id="@+id/tvRecharge"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="@string/chargeMoney"
+        android:textColor="@color/typeGreen"
+        android:textSize="18sp" />
+
+    <!-- 分隔线1 -->
+    <View
+        android:id="@+id/divider1"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/primaryBackDark" />
+
+    <!-- 提现按钮 -->
+    <TextView
+        android:id="@+id/tvExtract"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="@string/mentionMoney"
+        android:textColor="@color/typeRed"
+        android:textSize="18sp" />
+
+    <!-- 分隔线2 -->
+    <View
+        android:id="@+id/divider2"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/primaryBackDark" />
+
+    <!-- 匹配按钮 -->
+    <TextView
+        android:id="@+id/tvMatch"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:gravity="center"
+        android:text="@string/matchMoney"
+        android:textColor="@color/primaryText"
+        android:textSize="18sp"
+        android:visibility="gone" />
+
+</LinearLayout>

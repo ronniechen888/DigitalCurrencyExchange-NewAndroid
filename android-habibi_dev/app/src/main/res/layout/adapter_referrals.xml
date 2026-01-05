@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:paddingVertical="10dp"
+    >
+    <TextView
+        android:id="@+id/tvUserFirst"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="20dp"
+        android:gravity="center"
+        android:background="@drawable/vol_fffbea"
+        />
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_vertical"
+        android:layout_marginStart="12dp"
+        >
+        <TextView
+            android:id="@+id/itemUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:textColor="@color/color_20"
+            android:textSize="16sp" />
+        <TextView
+            android:id="@+id/itemDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textColor="@color/color_a0a0a0"
+            android:textSize="12sp" />
+    </LinearLayout>
+    <TextView
+        android:id="@+id/itemStatus"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginEnd="20dp"
+        android:gravity="center_vertical|end"
+        android:textColor="#17B852"
+        android:textSize="16sp"
+        android:text="Verified"
+        />
+</LinearLayout>

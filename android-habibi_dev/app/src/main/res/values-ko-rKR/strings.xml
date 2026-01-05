@@ -1,0 +1,1608 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="China">중국어(간체)</string>
+    <string name="English">영어</string>
+    <string name="Korean">한국어</string>
+    <string name="German">독일어</string>
+    <string name="French">프랑스어</string>
+    <string name="TraditionalChinese">중국어(번체)</string>
+    <string name="Italian">이탈리아어</string>
+    <string name="Spanish">스페인어</string>
+
+    <string name="app_name">HABIBI</string>
+    <string name="cancle">취소</string>
+    <string name="confirm">확인</string>
+    <string name="back">뒤로가기</string>
+    <string name="no_network">현재 네트워크가 없습니다</string>
+    <string name="parse_error">파싱 오류</string>
+    <string name="login_invalid">로그인이 만료되었습니다. 다시 로그인해주세요!</string>
+    <string name="no_data">데이터가 없습니다</string>
+    <string name="submit">제출</string>
+    <string name="exit_again">한 번 더 누르면 종료됩니다</string>
+    <string name="name">성명</string>
+    <string name="new_pwd">새 비밀번호</string>
+    <string name="new_pwd_shuru_signup">비밀번호를 입력하세요(6자리 이상 숫자·영문 조합)</string>
+    <string name="new_pwd2_shuru">비밀번호를 다시 입력하세요</string>
+    <string name="photograph">사진 촬영</string>
+    <string name="success">성공</string>
+    <string name="save">저장</string>
+
+    <string name="Start_downloading">다운로드를 시작합니다... 잠시만 기다려 주세요</string>
+    <string name="more">더보기</string>
+    <string name="index">지표</string>
+    <string name="hide">숨기기</string>
+    <string name="main">메인</string>
+    <string name="child">보조</string>
+    <string name="delete">삭제</string>
+
+    <!--权限-->
+    <string name="camera_permission">권한이 비활성화되었습니다. 카메라 권한을 켜주세요</string>
+    <string name="storage_permission">권한이 비활성화되었습니다. 저장소 권한을 켜주세요</string>
+    <string name="password_realname">먼저 자금 비밀번호 설정 및 실명 인증을 완료해주세요</string>
+    <string name="binding_phone_first">먼저 휴대폰 번호를 연동해주세요</string>
+    <string name="realname">실명 인증을 진행해주세요</string>
+    <string name="shangjia">판매자 인증을 진행해주세요</string>
+    <string name="tishi">정보를 완비하거나 이미지를 다시 선택해주세요</string>
+
+    <!--异常-->
+    <string name="Incomplete_information">입력 정보가 불완전합니다</string>
+    <string name="xieyi">이용자 계약 동의를 체크하지 않았습니다</string>
+    <string name="empty_address">데이터 오류, 주소가 비어 있습니다</string>
+    <string name="order_details_failed">주문 상세 가져오기 실패, 다시 가져오는 중</string>
+    <string name="No_qrcode">QR코드 주소가 설정되지 않았습니다</string>
+    <string name="No_ads">광고 정보를 가져오지 못했습니다. 다시 가져오는 중!</string>
+    <!--<string name="pwd_no_standard_tip">至少一个字母和数字6-20位</string>-->
+
+    <!--绑定手机号-->
+    <string name="nationality">국적</string>
+    <string name="china">중국</string>
+    <string name="start_bind">연동 시작</string>
+
+    <!--地区选择-->
+    <string name="egional_selection">지역 선택</string>
+
+    <!--修改手机号-->
+    <string name="change_phone_num">휴대폰 번호 변경</string>
+    <string name="changeBindPhoneNum">연동 휴대폰 번호 변경</string>
+    <string name="changeBindPhoneNumTip">계정에 연동된 휴대폰 번호를 변경 중입니다. 신원 인증을 진행해주세요</string>
+    <string name="receivePhoneCode">기존 휴대폰에서 인증문자를 받을 수 있습니다</string>
+    <string name="unReceivePhoneCode">기존 휴대폰에서 인증문자를 받을 수 없습니다</string>
+    <string name="unReceivePhoneCodeTip">기존 휴대폰에서 인증문자를 받을 수 없습니다. 고객센터로 문의해 연동을 변경해주세요</string>
+    <string name="handsetTailNumber">휴대폰 끝 번호</string>
+    <string name="receiveMessageCode">수신된 문자 인증코드</string>
+
+    <!--修改登录密码-->
+    <string name="changeLoginPassword">로그인 비밀번호 변경</string>
+    <string name="changeLoginPasswordTip1">이미 휴대폰 번호를 연동하셨습니다</string>
+    <string name="changeLoginPasswordTip2">성공적으로 변경되었습니다. 다시 로그인해주세요</string>
+    <string name="oldLoginPassword">기존 로그인 비밀번호</string>
+    <string name="newLoginPassword">새 로그인 비밀번호</string>
+    <string name="certainPassword">비밀번호 확인</string>
+
+    <!--设置 修改资金密码-->
+    <string name="setMoneyPassword">자금 비밀번호 설정</string>
+    <string name="setMoneyPasswordTip">현재 주변 환경이 안전한지 확인해 주세요</string>
+    <string name="changeMoneyPassword">자금 비밀번호 변경</string>
+    <string name="oldMoneyPassword">기존 자금 비밀번호</string>
+    <string name="newMoneyPassword">새 자금 비밀번호</string>
+    <string name="certainMoneyPassword">자금 비밀번호 확인</string>
+
+    <!--身份认证-->
+    <string name="IdCardNumber">신분증 번호</string>
+    <string name="Upload_success">업로드 성공</string>
+
+    <!--主页-->
+    <string name="home">홈</string>
+    <string name="market">시세</string>
+    <string name="transaction">거래</string>
+
+    <string name="fabi2">문의하기</string>
+    <string name="account">내 정보</string>
+    <string name="four_danjia">단가</string>
+
+    <string name="dz_time">입금 시간</string>
+    <string name="star_time">시작 시간</string>
+    <string name="end_time">종료 시간</string>
+    <string name="jiaoyi_dui">거래쌍</string>
+    <string name="jiaoyi_fangxiang">방향</string>
+    <string name="jiaoyi_weituoliang">위탁 수량</string>
+    <string name="jiaoyi_yichengjiao">체결 수량</string>
+    <string name="jiaoyi_shouxufei">수수료</string>
+    <string name="login_view">로그인 후 확인</string>
+    <string name="login_assets">총 자산 약(USDT 기준)</string>
+
+    <!--我的-->
+    <string name="not_logged_in">로그인되지 않음</string>
+    <string name="welcome_to">HABIBI에 오신 것을 환영합니다</string>
+    <string name="my_order">나의 청구서</string>
+    <string name="my_ads">나의 거래 광고</string>
+    <string name="my_message">플랫폼 알림</string>
+    <string name="my_entrust">현재 위탁</string>
+    <string name="history_trust">주문 내역</string>
+    <string name="my_credit">신원 인증</string>
+
+    <string name="my_version">버전 업데이트</string>
+    <string name="has_new_version">새 버전 발견</string>
+    <string name="my_language">언어 변경</string>
+    <string name="my_setting">설정 센터</string>
+    <string name="balance">총 자산 약(USDT 기준)</string>
+    <string name="balance_1">자산</string>
+    <string name="balance_2">나의 자산</string>
+    <string name="balance_3">자산 명세</string>
+    <string name="my_fabi">법정화폐 관리</string>
+    <string name="my_financial_management">활성형 재테크</string>
+    <string name="logout_confirm">로그아웃 하시겠습니까?</string>
+    <string name="logout_current_account">현재 계정에서 로그아웃</string>
+
+    <!-- C2C交易(承兑商版) -->
+    <string name="ctc_title">고객센터를 클릭하면, 담당자가 거래를 도와드립니다</string>
+    <string name="ctc_buy_amount_tips">매수 수량을 입력하세요</string>
+    <string name="ctc_amount_tips">50~50000 사이의 숫자를 입력하세요</string>
+    <string name="ctc_sell_amount_tips">매도 수량을 입력하세요</string>
+
+    <!-- 平台消息-->
+    <string name="message_details">공지</string>
+
+    <!-- 我的推广-->
+    <string name="remark">비고(Memo)</string>
+
+    <!-- 订单申诉-->
+    <string name="order_appeal">주문 이의 제기</string>
+    <string name="appealTip">이의 제기 내용을 최대한 빨리 처리해 드리니 잠시만 기다려 주세요</string>
+    <string name="appealTip2">이의 제기 사유를 간단히 입력해주세요(300자 이내)</string>
+
+    <!-- 聊天-->
+    <string name="chat">대화 중</string>
+    <string name="send_chat">전송</string>
+    <string name="recently">방금</string>
+
+    <!-- 委托-->
+    <string name="item_buy">매수</string>
+    <string name="item_sell">매도</string>
+    <string name="lishi">내역</string>
+    <string name="current_trust">현재 위탁</string>
+
+    <string name="undone">취소됨</string>
+    <string name="traded_trade">체결 완료</string>
+    <string name="trading">거래 중</string>
+    <string name="trust_detail">거래 상세</string>
+    <string name="item_time">시간</string>
+    <string name="item_cost">체결가</string>
+    <string name="item_number">위탁 수량</string>
+    <string name="item_charge">수수료</string>
+    <string name="all">전체</string>
+    <string name="text_buy">매수</string>
+    <string name="text_buy_one">구매</string>
+    <string name="text_sale">매도</string>
+    <string name="text_price">가격</string>
+    <string name="text_number">수량</string>
+    <string name="text_number2">수량:</string>
+    <string name="text_entrust">위탁 금액</string>
+    <string name="text_xian_login">먼저 로그인해주세요</string>
+    <string name="text_login_disabled">로그인 정보가 만료되었습니다. 다시 로그인해주세요!</string>
+    <string name="text_pan">호가</string>
+    <string name="login_entity">로그인/회원가입 해주세요</string>
+    <string name="text_entity">데이터가 없습니다</string>
+    <string name="text_enter_price">가격을 입력하세요</string>
+
+    <string name="text_best_price">시장 최적가로 체결</string>
+    <string name="text_best_sale">시장 최적가로 체결</string>
+    <string name="text_best_prices">최적 가격</string>
+    <string name="text_used">사용 가능</string>
+    <string name="text_sell_one">판매</string>
+    <string name="text_sell_two">매도</string>
+    <string name="text_volume">거래량</string>
+    <string name="text_average_price">평균 체결가</string>
+    <string name="text_entrust_num">위탁 수량</string>
+    <string name="text_total_deal">총 체결 금액</string>
+    <string name="text_total_entrust">총 위탁 금액</string>
+    <string name="text_turnover">합계</string>
+    <string name="text_24_change">24H 거래량</string>
+    <string name="text_actual_deal">체결 수량</string>
+    <string name="marketPrice">시장가</string>
+
+    <string-array name="text_type">
+        <item>지정가 주문</item>
+        <item>시장가 주문</item>
+    </string-array>
+    <string-array name="text_type_array">
+        <item>선택 취소</item>
+        <item>지정가 주문</item>
+        <item>시장가 주문</item>
+    </string-array>
+    <string-array name="text_type_param">
+        <item>선택 취소</item>
+        <item>LIMIT_PRICE</item>
+        <item>MARKET_PRICE</item>
+    </string-array>
+    <string-array name="text_direction">
+        <item>선택 취소</item>
+        <item>매수</item>
+        <item>매도</item>
+    </string-array>
+    <string name="bhb_deduct">HAB로 수수료 차감</string>
+    <string name="dialog_cancel">사용 안 함</string>
+    <string name="dialog_confirm">사용</string>
+
+    <!-- 撤销-->
+    <string name="text_repeal">취소</string>
+    <string name="text_wei_price">위탁 가격</string>
+    <string name="dialog_one_title">위탁 취소 확인</string>
+    <string name="dialog_one_one">정말 주문을 취소하시겠습니까?</string>
+    <string name="dialog_one_two">주문 취소</string>
+    <string name="dialog_one_cancel">취소</string>
+    <string name="dialog_msg_one">위탁 가격:</string>
+    <string name="dialog_msg_two">위탁 총액:</string>
+    <string name="dialog_msg_three">위탁 수량:</string>
+    <string name="dialog_msg_four">종류:</string>
+    <string name="dialog_sure">확인</string>
+    <string name="text_sure">확인</string>
+    <string name="dialog_two_title_buy">위탁 매수</string>
+    <string name="dialog_two_title_sell">위탁 매도</string>
+    <string name="dialog_three_title">주문 확인</string>
+    <string name="dialog_three_one">구매 가격</string>
+    <string name="dialog_three_two">구매 수량</string>
+    <string name="dialog_three_three">구매 총액</string>
+    <string name="dialog_three_ones">판매 가격</string>
+    <string name="dialog_three_twos">판매 수량</string>
+    <string name="dialog_three_threes">판매 총액</string>
+    <string name="dialog_three_msg">알림: 가격을 확인한 후 주문해주세요. 주문 후 이 거래의 자금은 에스크로로 잠금되니 안심하고 거래하셔도 됩니다.</string>
+
+    <!--K线图 收藏 -->
+    <string name="text_add_favorite">관심종목 추가</string>
+    <string name="text_add_fail">추가 실패</string>
+    <string name="text_add_success">추가 성공</string>
+    <string name="text_collected">이미 즐겨찾기됨</string>
+    <string name="text_cancel_fail">취소 실패</string>
+    <string name="text_cancel_success">취소 성공</string>
+
+    <!--我的订单-->
+    <string name="order_done">완료됨</string>
+
+    <!--订单详情-->
+    <string name="orderdetail">주문 상세</string>
+    <string name="contact_with_me">나에게 연락</string>
+    <string name="order_status">주문 상태</string>
+    <string name="Payment_countdown">결제 카운트다운</string>
+    <string name="order_information">주문 정보</string>
+    <string name="Transaction_object">거래 상대</string>
+    <string name="Order_number">주문 번호</string>
+    <string name="transaction_price">거래 가격</string>
+    <string name="transactions_Number">거래 수량</string>
+    <string name="Trading_time">거래 시간</string>
+    <string name="Transaction_amount">거래 금액</string>
+    <string name="payment_information">결제 정보</string>
+    <string name="paymentTip">사용자가 아직 알리페이 계정을 추가하지 않았습니다</string>
+    <string name="paymentTip2">사용자가 아직 위챗 계정을 추가하지 않았습니다</string>
+    <string name="paymentTip3">사용자가 아직 은행카드 계정을 추가하지 않았습니다</string>
+    <string name="order_release">주문 코인 방출</string>
+    <string name="Payment_done">결제 완료</string>
+    <string name="Cancel_order">주문 취소</string>
+    <string name="paymentTip4">이 주문에 문제가 있나요?</string>
+    <string name="paymentTip5">클릭하여 이의 제기</string>
+    <string name="Download_failed">다운로드 실패</string>
+    <string name="paymentTip6">거래 비밀번호를 입력해주세요</string>
+    <string name="Warm_prompt">알림</string>
+    <string name="paymentTip7">해당 주문을 취소하려고 합니다. 계속하시겠습니까?</string>
+    <string name="paymentTip8">정말 결제를 완료하셨습니까?</string>
+    <string name="paymentTip9">해당 주문에 대해 이의 제기를 하시겠습니까?</string>
+    <string name="paymentTip10">계속</string>
+
+    <!--C2c-->
+    <string name="text_buy_coin">매수</string>
+    <string name="text_sale_coin">매도</string>
+    <string name="text_no_order">데이터가 없습니다&#8230;</string>
+    <string name="text_chu_sho">판매</string>
+    <string name="text_gou_mai">구매</string>
+    <string name="text_much_buy">얼마를 구매하시겠습니까?</string>
+    <string name="text_much_sale">얼마를 판매하시겠습니까?</string>
+    <string name="text_to_login">로그인하기</string>
+    <string name="text_deal_num">거래 횟수 </string>
+    <string name="text_surplus_num">잔여 수량 </string>
+    <string name="text_quota">한도</string>
+    <string name="text_quota2">한도:</string>
+    <string name="text_app_rate">긍정 평가율</string>
+
+    <string name="text_deal_his">거래 내역</string>
+    <string name="text_ad_mes">광고 메모:</string>
+    <string name="text_warn">거래 알림</string>
+    <string name="text_warn_one">1. 거래 전 판매자의 거래 정보를 자세히 확인하세요.</string>
+    <string name="text_warn_two">2. 플랫폼에서만 소통 및 약속을 진행하시고, 관련 대화 기록을 잘 보관해주세요.</string>
+    <string name="text_warn_three">3. 거래 분쟁 발생 시, 플랫폼 우측 상단 도움말을 통해 문제를 해결하세요.</string>
+
+    <!--发布购买广告-->
+    <string name="text_ad_change">광고 수정</string>
+    <string name="text_change">수정</string>
+    <string name="text_ad_title">매수 광고 등록</string>
+    <string name="text_ad_titles">매도 광고 등록</string>
+    <string name="text_ad_select">선택하세요</string>
+    <string name="text_ad_bi">코인 선택</string>
+    <string name="text_ad_place">소재지</string>
+    <string name="text_ad_type">통화 유형</string>
+    <string name="text_ad_guo">국가에 따라 자동 선택</string>
+    <string name="text_ad_price_type">가격 유형</string>
+    <string name="text_ad_price_one">고정 가격</string>
+    <string name="text_ad_price_two">실시간 가격</string>
+    <string name="text_ad_yi_jia">프리미엄</string>
+    <string name="text_ad_yi_one">고정 가격에서는 프리미엄을 입력할 필요가 없습니다</string>
+    <string name="text_ad_yi_two">시장가에 대한 프리미엄 비율</string>
+    <string name="text_ad_jiao_yi">거래 가격</string>
+    <string name="text_ad_jiao_one">거래 가격을 입력하세요</string>
+    <string name="text_ad_jiao_two">시장가와 프리미엄에 따라 자동 계산</string>
+    <string name="text_ad_min">최소 수량</string>
+    <string name="text_ad_min_msg">각 거래의 최소 한도</string>
+    <string name="text_ad_max">최대 수량</string>
+    <string name="text_ad_max_msg">각 거래의 최대 한도</string>
+    <string name="text_ad_buy_num">매수 수량</string>
+    <string name="text_ad_sell_num">매도 수량</string>
+    <string name="text_ad_buy_num_msg">거래 수량</string>
+    <string name="text_ad_shou">수금 방식</string>
+    <string name="text_ad_fu_time">결제 기한</string>
+    <string name="text_ad_fu_hint">결제 기한을 선택하세요</string>
+    <string name="text_ad_minu">분</string>
+    <string name="text_ad_money">자금 비밀번호</string>
+    <string name="text_ad_money_hint">자금 비밀번호를 입력하세요</string>
+    <string name="text_ad_hui_fu">자동 응답 여부</string>
+    <string name="text_ad_y">예</string>
+    <string name="text_ad_n">아니오</string>
+    <string name="text_ad_zi_dong">자동 응답 내용</string>
+    <string name="text_ad_zi_dong_hint">자동 응답 내용을 입력하세요</string>
+    <string name="text_ad">광고 메모</string>
+    <string name="text_ad_hint">광고 메모를 입력하세요</string>
+    <string name="text_fa_bu">등록</string>
+    <string name="text_ad_fu_kuan">결제 방식을 선택하세요</string>
+
+    <string name="text_ad_entity">광고 정보 입력이 불완전합니다!</string>
+    <string name="minLimitTip">최소 수량은 100 USD 이상이어야 합니다</string>
+    <string name="maxLimitTip">최대 수량은 다음을 초과할 수 없습니다</string>
+
+    <!--安全中心-->
+    <string name="gesturesPassword">제스처 비밀번호</string>
+    <string name="gesturesPassThirdPartTip6">최소 네 개의 점을 연결해주세요. 다시 입력하세요</string>
+    <string name="gesturesPassThirdPartTip7">제스처 비밀번호를 다시 그려주세요</string>
+    <string name="set_up_success">설정 성공</string>
+    <string name="Abolish_success">해제 성공</string>
+    <string name="Password_error">비밀번호 오류</string>
+
+    <!--设置-->
+    <string name="language">언어 설정</string>
+    <string name="feed_back">의견 피드백</string>
+    <string name="about_us">회사 소개</string>
+    <string name="simplifiedChinese">중국어 간체</string>
+    <string name="Japanese">일본어</string>
+    <string name="versionUpdateTip">최신 버전입니다. 업데이트 필요 없습니다</string>
+    <string name="versionUpdateTip2">지금 업데이트를 시작하시겠습니까?</string>
+    <string name="versionUpdateTip3">다운로드 주소가 존재하지 않습니다!</string>
+    <string name="versionUpdateTip4">다운로드 중</string>
+    <string name="versionUpdateTip5">열심히 다운로드 중...</string>
+    <string name="yes">예</string>
+    <string name="no">아니오</string>
+
+    <!--关于我们-->
+    <string name="gongsijianjie">회사 소개</string>
+    <string name="weixinkefu">고객센터</string>
+
+    <!--切换用户-->
+
+    <!--意见反馈-->
+    <string name="feed_message">고객님의 의견은 저희에게 매우 중요합니다!</string>
+    <string name="feed_et_hint">더 나은 서비스를 위해 소중한 의견을 남겨주세요!</string>
+    <string name="feed_et_number_email">휴대폰 번호/이메일(선택)</string>
+
+    <!--钱包管理-->
+    <string name="detail">내역</string>
+    <string name="searchAssets">자산 검색</string>
+    <string name="hidden0Currency">잔액 0인 코인 숨기기</string>
+    <string name="notRaiseMoneyTip">현재 입출금을 지원하지 않습니다</string>
+    <string name="availableCoin">사용 가능</string>
+    <string name="freezeCoin">동결</string>
+    <string name="suocang">출시 대기</string>
+    <string name="mentionMoney">출금</string>
+    <string name="chargeMoney">입금</string>
+    <string name="matchMoney">매칭</string>
+    <string name="activityexchange">이벤트 교환</string>
+    <string name="ctcbuy">C2C 매수</string>
+    <string name="ctcsell">C2C 매도</string>
+    <string name="noAddAddressTip">먼저 충전 주소를 생성해주세요</string>
+    <string name="type">유형</string>
+    <string name="amount">수량</string>
+    <string name="poundage">수수료</string>
+    <string name="detailTableViewTip">거래 내역이 없습니다</string>
+    <string name="MatchAmount">매칭 수량</string>
+    <string name="MaxMatchAmount">최대 매칭 수량</string>
+    <string name="mentionMoneyAddress">출금 주소</string>
+    <string name="top_up">충전</string>
+    <string name="withdrawal">출금</string>
+    <string name="transfer">이체</string>
+    <string name="coinCurrencyTrading">코인 거래</string>
+    <string name="myCommunity">나의 커뮤니티</string>
+    <string name="FiatMoneyBuy">법정화폐 매수</string>
+    <string name="FiatMoneySell">법정화폐 매도</string>
+    <string name="activitiesReward">이벤트 보상</string>
+    <string name="promotionRewards">프로모션 보상</string>
+    <string name="shareOutBonus">배당</string>
+    <string name="vote">투표</string>
+    <string name="ArtificialTop_up">수동 충전</string>
+
+    <!--充币 提币-->
+    <string name="savePhoto">QR코드를 앨범에 저장</string>
+    <string name="copyAddress">주소 복사</string>
+    <string name="unChargeMoneyTip1">충전 주소가 없습니다</string>
+    <string name="inputAddAdress">수신 주소를 입력하세요</string>
+    <string name="accountNum">실수령 수량</string>
+    <string name="addMoneyTip">수수료는 다음 범위여야 합니다</string>
+    <string name="addMoneyTip2">최소 출금 수량</string>
+
+    <!--我的广告-->
+    <string name="grounding">판매 중</string>
+    <string name="shelved">내림</string>
+    <string name="limit">한도</string>
+
+    <!--我的信息-->
+    <string name="account_settings">계정 설정</string>
+    <string name="photo">프로필 사진</string>
+    <string name="binding_phone">휴대폰 번호 연동</string>
+    <string name="binding_email">이메일 연동</string>
+    <string name="binding_account">수금 계좌</string>
+    <string name="login_password">로그인 비밀번호</string>
+    <string name="capital_password">비밀번호 찾기</string>
+    <string name="capital_passwordTip">자금 비밀번호를 입력하세요</string>
+    <string name="id_credit">실명 인증</string>
+    <string name="bound">수정</string>
+    <string name="bound2">설정됨</string>
+    <string name="unbound">미연동</string>
+    <string name="had_set">수정</string>
+    <string name="not_set">미설정</string>
+    <string name="verification">인증 완료</string>
+    <string name="unverified">미인증</string>
+    <string name="creditting">심사 중</string>
+    <string name="creditfail">심사 실패</string>
+    <string name="ali_account">알리페이 계정</string>
+    <string name="weichat_account">위챗 계정</string>
+    <string name="unionpay_account">은행카드 계좌번호</string>
+    <string name="unionpay_accountTip">은행카드 번호를 입력하세요</string>
+    <string name="unionpay_accountTip2">은행카드 번호를 다시 입력하세요</string>
+    <string name="QRcode_for_receivables">수금용 QR코드</string>
+    <string name="alipay_binding">알리페이 연동</string>
+    <string name="bank_card_binding">은행카드 연동</string>
+    <string name="bank">계좌 개설 은행</string>
+    <string name="account_opening_branch">지점명</string>
+    <string name="account_opening_branchTip">지점명을 입력하세요</string>
+    <string name="confirm_cardnumber">카드 번호 확인</string>
+    <string name="diff_cardnumber">은행카드 번호가 일치하지 않습니다</string>
+    <string name="weChat_binding">위챗 연동</string>
+    <string name="binding">연동</string>
+
+    <!--登录-->
+    <string name="login">로그인</string>
+    <string name="regist">회원가입</string>
+    <string name="username">휴대폰 번호</string>
+    <string name="username_shuru">휴대폰 번호/이메일을 입력하세요</string>
+
+    <string name="password">비밀번호</string>
+    <string name="password_shuru">비밀번호를 입력하세요</string>
+    <string name="forgot_password">비밀번호를 잊으셨나요?</string>
+    <string name="goto_regist">지금 가입하기</string>
+    <string name="goto_login">지금 로그인</string>
+    <string name="no_zhanghao">HABIBI 계정이 없으신가요?</string>
+    <string name="yes_zhanghao">이미 HABIBI 계정이 있습니다</string>
+
+    <!--注册-->
+    <string name="email_sign_up">이메일로 가입</string>
+
+    <string name="phone_sign_up">휴대폰 번호로 가입</string>
+    <string name="phone_number">휴대폰 번호</string>
+    <string name="send_code">인증코드 전송</string>
+    <string name="re_send">재전송</string>
+    <string name="phone_code">문자 인증코드</string>
+    <string name="email_code">이메일 인증코드</string>
+    <string name="repeat_password">비밀번호 확인</string>
+    <string name="phone_not_correct">휴대폰 번호가 올바르지 않습니다</string>
+    <string name="phone_not_correct_email">이메일이 올바르지 않습니다</string>
+    <string name="pwd_diff">두 비밀번호가 일치하지 않습니다!</string>
+    <string name="code">인증코드</string>
+    <string name="code_shuru">휴대폰 인증코드를 입력하세요</string>
+    <string name="code_shuru_email">이메일 인증코드를 입력하세요</string>
+    <string name="code1_shuru">초대 코드를 입력하세요</string>
+
+    <!--忘记密码-->
+    <string name="email">이메일</string>
+    <string name="email_retrieve">이메일 인증</string>
+    <string name="phone_retrieve">비밀번호 찾기</string>
+    <string name="email_diff">이메일 형식이 올바르지 않습니다</string>
+
+    <!--充币-->
+    <string name="copy_success">클립보드에 복사되었습니다!</string>
+
+    <!--关于我们-->
+    <string name="about_1">
+HABIBI는 전 세계적으로 선도적인 디지털 자산 거래 플랫폼으로, 케이맨 제도에 등록되어 있으며 핵심 운영팀은 홍콩에 위치해 있습니다. HABIBI의 핵심 구성원은 최고 수준의 인터넷 및 금융 회사 출신으로, 대부분은 비트코인과 블록체인에 대한 깊은 신념을 가진 신봉자입니다. 우리는 블록체인이 전통적인 독점 금융 시스템을 바꾸고, 보다 민주적이고 자율적인 사회 구조를 구축할 것이라 굳게 믿고 있습니다.\n</string>
+    <string name="about_2">HABIBI 플랫폼은 전문 금융급 거래 아키텍처를 보유하고 있으며, 자체 개발한 고성능 메모리 매칭 엔진을 갖추고 있습니다. 플랫폼은 전량 콜드월렛 충전 시스템 + 멀티시그 + 고성능 DDOS 방어 시스템 등 거래 구조를 채택하여 고객 자산의 안전을 보장합니다。
+HABIBI는 고객이 투자 기회를 더 잘 포착할 수 있도록, 고객센터 부서에 수평적인 관리 체계를 도입하여 초고속 서비스 응답 메커니즘을 구축했습니다. 자산 고객 매니저는 연중무휴 7*24시간 온라인으로, 고객에게 입금/출금 등 서비스를 제공하며, 5분 이내 자산 입출금을 완료할 수 있도록 보장합니다。\n</string>
+    <string name="about_3">HABIBI는 엄격하게 우수 프로젝트를 선별하고, 안전하고 안정적인 자산 수탁 서비스를 제공합니다。HABIBI는 "정직, 공정, 열정, 개방"의 이념을 바탕으로, 사용자에게 안전하고 신뢰할 수 있으며 효율적이고 친화적인 궁극의 거래소를 만들기 위해 최선을 다하고 있습니다。비록 지금은 디지털 자산이 아직 작은 영역에서만 유통되고 있지만, 우리는 모든 사람이 완전히 소유할 수 있는 이러한 자산이 미래에는 반드시 널리 보급될 것이라고 믿습니다. 함께 노력하며 그날을 기대해 봅시다!</string>
+
+    <string-array name="home_two_top_tab">
+        <item>관심</item>
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string-array name="home_six_top_tab">
+        <item>오픈 포지션</item>
+        <item>포지션 종료</item>
+    </string-array>
+
+    <string-array name="home_seven_top_tab">
+        <item>지난 결과</item>
+        <item>실시간 시세</item>
+    </string-array>
+
+    <string-array name="k_line_tab">
+        <item>분 시세</item>
+        <item>1분</item>
+        <item>5분</item>
+        <item>1시간</item>
+        <item>1일</item>
+        <item>30분</item>
+        <item>1주</item>
+        <item>1개월</item>
+    </string-array>
+
+    <string-array name="k_line_tab_new">
+        <item>분 시세</item>
+        <item>5분</item>
+        <item>1시간</item>
+        <item>1일</item>
+        <item>1분</item>
+        <item>30분</item>
+        <item>1주</item>
+        <item>1개월</item>
+    </string-array>
+
+    <string-array name="k_line_tab_option">
+        <item>분 시세</item>
+        <item>1분</item>
+        <item>5분</item>
+        <item>30분</item>
+        <item>1시간</item>
+        <item>1일</item>
+    </string-array>
+
+    <string-array name="order_status">
+        <item>미결제</item>
+        <item>결제 완료</item>
+        <item>완료됨</item>
+        <item>취소됨</item>
+        <item>이의 제기 중</item>
+    </string-array>
+
+    <string-array name="ctc_payType">
+        <item>은행카드</item>
+        <item>알리페이</item>
+        <item>위챗페이</item>
+    </string-array>
+
+    <string-array name="ctc_payTypeBank">
+        <item>은행카드</item>
+    </string-array>
+
+    <string-array name="bank_name">
+        <item>중국공상은행</item>
+        <item>중국농업은행</item>
+        <item>중국건설은행</item>
+        <item>중국우정저축은행</item>
+        <item>초상은행</item>
+        <item>중국은행</item>
+        <item>교통은행</item>
+        <item>중신은행</item>
+        <item>화샤은행</item>
+        <item>중국민생은행</item>
+        <item>광파은행</item>
+        <item>핑안은행</item>
+        <item>흥업은행</item>
+        <item>상하이포동발전은행</item>
+        <item>절상은행</item>
+        <item>발해은행</item>
+        <item>항풍은행</item>
+        <item>씨티은행</item>
+        <item>스탠다드차타드은행</item>
+        <item>HSBC은행</item>
+        <item>중국광대은행</item>
+        <item>상하이은행</item>
+        <item>장쑤은행</item>
+        <item>충칭은행</item>
+        <item>톈진은행</item>
+        <item>샤먼은행</item>
+        <item>도시상업은행</item>
+        <item>농촌상업은행</item>
+        <item>휘상은행</item>
+    </string-array>
+
+    <string-array name="timeLimit">
+        <item>15분</item>
+        <item>30분</item>
+        <item>45분</item>
+        <item>60분</item>
+    </string-array>
+
+    <string name="bid">매수 호가</string>
+    <string name="number">수량</string>
+    <string name="number2">수량:</string>
+    <string name="price">가격</string>
+    <string name="selling">매도 호가</string>
+    <string name="time">시간</string>
+    <string name="direction">방향</string>
+
+    <string-array name="k_line_depth">
+        <item name="depth">깊이</item>
+        <item name="font_kline_volume">체결</item>
+    </string-array>
+    <string-array name="exchange_type">
+        <item name="no_select">선택 취소</item>
+        <item name="top_up">충전</item>
+        <item name="withdrawal">출금</item>
+        <item name="transfer">이체</item>
+        <item name="coinCurrencyTrading">코인 거래</item>
+        <item name="FiatMoneyBuy">OTC 매수</item>
+        <item name="FiatMoneySell">OTC 매도</item>
+        <item name="activitiesReward">이벤트 보상</item>
+        <item name="promotionRewards">프로모션 보상</item>
+        <item name="shareOutBonus">배당</item>
+        <item name="vote">투표</item>
+        <item name="ArtificialTop_up">수동 충전</item>
+        <item name="match">에어드롭</item>
+        <item name="Activity_buy">이벤트 교환</item>
+        <item name="ctc_buy">CTC 매수</item>
+        <item name="ctc_sell">CTC 매도</item>
+        <item name="red_out">红包 발행</item>
+        <item name="red_in">红包 수령</item>
+        <item name="withdrawcode_out">출금 코드 출금</item>
+        <item name="withdrawcode_in">출금 코드 충전</item>
+        <item name="contract_fee">영구 계약 수수료</item>
+        <item name="contract_proit">영구 계약 수익</item>
+        <item name="contract_loss">영구 계약 손실</item>
+        <item name="option_fail">예측 계약 실패</item>
+        <item name="option_fee">예측 계약 수수료</item>
+        <item name="option_reward">예측 계약 보너스</item>
+
+        <item name="contract_award">계약 리베이트</item>
+        <item name="level_award">동급 보상</item>
+        <item name="platform_fee_award">플랫폼 수수료 수입</item>
+        <item name="second_fail">초단기 계약 실패</item>
+        <item name="second_reward">초단기 계약 보너스</item>
+        <item name="finance_reward">재테크 이자</item>
+        <item name="pay_charge_fee">지출 자금 비용</item>
+        <item name="get_charge_fee">취득 자금 비용</item>
+        <item name="auto_invest_buy">적립식 매수</item>
+        <item name="auto_invest_sell">적립식 매도</item>
+        <item name="locked_saving_buy">정기 상품 구매</item>
+        <item name="locked_saving_sell">정기 상품 상환</item>
+        <item name="transfer_in_coin">코인 기준 계약 이체 입금</item>
+        <item name="transfer_out_coin">코인 기준 계약 이체 출금</item>
+        <item name="transfer_in_usdt">USDT 기준 계약 이체 입금</item>
+        <item name="transfer_out_usdt">USDT 기준 계약 이체 출금</item>
+        <item name="transfer_in_second">초단기 계약 이체 입금</item>
+        <item name="transfer_out_second">초단기 계약 이체 출금</item>
+        <item name="transfer_in">코인 간 이체 입금</item>
+        <item name="transfer_out">코인 간 이체 출금</item>
+    </string-array>
+
+    <!-- TODO: 以下是新加的 -->
+
+    <!--    登录-->
+    <string name="input_account_password">계정과 비밀번호를 입력하세요!</string>
+    <string name="login_register">로그인/회원가입</string>
+
+    <!--    手势验证-->
+    <string name="hint">힌트</string>
+    <string name="forget_pwd">제스처 비밀번호를 잊으셨습니다. 다시 로그인해야 합니다!</string>
+    <string name="go_login">로그인하기</string>
+    <string name="least_four_dot">최소 4개의 점을 연결해주세요</string>
+    <string name="pwd_ok">비밀번호가 정확합니다</string>
+    <string name="input_gesture_pwd">제스처 비밀번호를 입력하세요</string>
+    <string name="forget_gesture_pwd">제스처 비밀번호를 잊으셨나요?</string>
+    <string name="open_gesture">자산 보안을 위해 [내 정보] -> [보안 설정] -> [제스처 비밀번호]에서 제스처 비밀번호 기능을 켜는 것을 권장합니다!</string>
+    <string name="no_hint">다시 표시하지 않기</string>
+    <string name="photo_album">앨범</string>
+
+    <!--    主页-->
+    <string name="Professional_contract">전문 계약</string>
+    <string name="Option_contract">옵션 계약</string>
+    <string name="option_account">옵션 계정</string>
+    <string name="input_direction">방향을 입력하세요</string>
+    <string name="input_trading">거래쌍을 입력하세요</string>
+    <string name="input_type">유형을 입력하세요</string>
+    <string name="start_stop_time">시작/종료 시간</string>
+    <string name="reset">초기화</string>
+    <string name="questions_guides_information">도움말 보기</string>
+    <string name="news_events_information">뉴스/이벤트/정보</string>
+    <string name="announcement_center">공지/알림</string>
+    <string name="money_in_out">위안화 입출금</string>
+    <string name="up_announcement">상승률 상위</string>
+    <string name="down_announcement">하락률 상위</string>
+    <string name="FiatMoney">법정화폐</string>
+    <string name="input_coin">코인을 입력하세요</string>
+    <string name="stop_time_create_time">시작/종료 시간은 수수료 발생 시간을 기준으로 합니다</string>
+    <string name="receiving_set">결제 설정</string>
+
+    <!--    我的-->
+    <string name="my_input_name">실명을 입력하세요</string>
+    <string name="my_input_id">신분증 번호를 입력하세요</string>
+    <string name="my_no_uploading">신분증 사진</string>
+    <string name="my_no_pass">미통과 사유:</string>
+    <string name="tv_coins">코인 계정</string>
+    <string name="tv_constract">영구 계약 계정</string>
+    <string name="tv_option">옵션 계정</string>
+
+    <string name="autonym1">심사를 기다려주세요!</string>
+    <string name="autonym2">실명 인증이 완료되었습니다!</string>
+    <string name="autonym3">사용자 세션이 만료되었습니다. 다시 로그인해주세요</string>
+    <string name="help_centre">도움말</string>
+    <string name="often_issue">자주 묻는 질문</string>
+    <string name="new_guide">초보자 가이드</string>
+    <string name="deal_guide">거래 가이드</string>
+    <string name="currency_data">코인 정보</string>
+    <string name="market_technology">시세 기술</string>
+    <string name="clause_protocol">약관</string>
+    <string name="tv_else">기타</string>
+    <string name="bank_card_name">카드 명의</string>
+    <string name="bank_card_phone">카드 번호</string>
+
+    <string name="my_invite">나의 초대</string>
+    <string name="my_invite_link">나의 초대 링크</string>
+    <string name="one_friend">1단계 친구</string>
+    <string name="two_friend">2단계 친구</string>
+    <string name="commission_revenue">커미션 수익</string>
+    <string name="partnership_level">파트너 등급</string>
+    <string name="legal_coin_money">법정화폐 입금</string>
+    <string name="one_message">개인 정보</string>
+
+    <string name="copylink">링크 복사</string>
+    <string name="saveImage">이미지 저장</string>
+    <string name="savelocally">로컬에 저장되었습니다</string>
+
+    <!-- OTC -->
+    <string name="tv_wait_order">수락 대기</string>
+    <string name="tv_already_order">수락 완료</string>
+    <string name="tv_now_payment">즉시 결제</string>
+    <string name="tv_payment">결제 완료</string>
+    <string name="tv_succee">완료됨</string>
+    <string name="tv_cancel">취소됨</string>
+    <string name="text_good">좋은 평가</string>
+    <string name="buy_usdt">USDT 매수</string>
+    <string name="sell_usdt">USDT 매도</string>
+    <string name="buy_price">매수 가격:</string>
+    <string name="buy_number">매수 수량:</string>
+    <string name="buy_type">결제 방식:</string>
+    <string name="buy_money">정산 금액:</string>
+    <string name="already_buy">주문 후 30분 이내에 결제를 완료하고 주문을 “결제 완료”로 표시해주세요</string>
+    <string name="sell_price">매도 가격:</string>
+    <string name="sell_number">매도 수량:</string>
+    <string name="sell_type">수금 방식:</string>
+    <string name="deal_notice">거래 유의사항</string>
+
+    <!--    订单-->
+    <string name="order_time">주문 시간</string>
+    <string name="settlement_amount">정산 총액</string>
+    <string name="Payment_receipt_account">결제/수금 계정</string>
+    <string name="gather_code">수금 코드</string>
+    <string name="account_paid_tab">결제 완료로 표시</string>
+    <string name="remove_order">주문 취소</string>
+    <string name="sure_order">주문 확인</string>
+    <string name="order_name">이름</string>
+    <string name="order_direction">방향</string>
+    <string name="order_current_price">현재가</string>
+    <string name="order_transaction_mode">거래 모드</string>
+    <string name="order_count_buy">구매 수량</string>
+
+    <!--合约-->
+    <string name="contract">계약</string>
+    <string name="text_open_many">롱 진입</string>
+    <string name="text_open_null">숏 진입</string>
+    <string name="text_flatmore">롱 청산</string>
+    <string name="text_flatnull">숏 청산</string>
+    <string name="text_all_model">전仓 모드</string>
+    <string name="text_chase_model">개별 포지션 모드</string>
+    <string name="text_limit_entrust">지정가 주문</string>
+    <string name="text_Market_entrust">시장가 주문</string>
+    <string name="text_plan_entrust">손익 설정</string>
+    <string name="text_hold">현재 보유 포지션</string>
+    <string name="text_current_entrust">현재 주문</string>
+    <string name="text_history_entrust">과거 주문</string>
+    <string name="text_entrust_details">주문 상세</string>
+    <string name="text_clear">주문 취소</string>
+    <string name="text_entrust_type">주문 유형</string>
+    <string name="text_enter_price_constract">주문가</string>
+    <string name="text_trigger_price_constract">트리거 가격</string>
+    <string name="text_transaction_price">체결가</string>
+    <string name="text_guarantee_money">증거금</string>
+    <string name="text_entrust_number">주문 수량</string>
+    <string name="text_leverage">레버리지 배수</string>
+    <string name="text_earnings">수익</string>
+    <string name="text_earnings_rate">수익률</string>
+    <string name="text_inventory">보유 수량</string>
+    <string name="inventory">보유 포지션</string>
+    <string name="text_Amount">청산 가능 수량</string>
+    <string name="text_average_open">평균 진입가</string>
+    <string name="text_Current_margin">현재 증거금</string>
+    <string name="text_margin_rate">증거금 비율</string>
+    <string name="text_compute">손익 정산</string>
+    <string name="ent_status1">주문 중</string>
+    <string name="ent_status2">취소됨</string>
+    <string name="ent_status3">주문 실패</string>
+    <string name="ent_status4">주문 성공</string>
+    <string name="ent_statusblast">강제청산</string>
+    <string name="text_open_flat">진입/청산</string>
+    <string name="text_open">진입</string>
+    <string name="text_flat">청산</string>
+    <string name="buyOpenmore">매수 롱 진입</string>
+    <string name="sellOpennull">매도 숏 진입</string>
+    <string name="buyflatnull">매수 숏 청산</string>
+    <string name="sellflatmore">매도 롱 청산</string>
+    <string name="Openmore">롱 진입 가능:</string>
+    <string name="Opennull">숏 진입 가능:</string>
+    <string name="flatnull">숏 포지션 청산 가능:</string>
+    <string name="flatmore">롱 포지션 청산 가능:</string>
+    <string name="zhang">장</string>
+    <string name="text_limit">지정가 주문</string>
+    <string name="text_Market">시장가 주문</string>
+    <string name="tv_select_condition">필터 조건을 선택하세요</string>
+    <string name="tv_select_start_time">시작 시간을 선택하세요</string>
+    <string name="tv_select_finish_time">종료 시간을 선택하세요</string>
+
+    <string name="input_big_buy">입력 수량이 구매 가능 수량보다 큽니다!</string>
+    <string name="find_error">예외 오류가 발생했습니다!</string>
+    <string name="put_list_ok">주문 성공</string>
+    <string name="more_head">롱 포지션</string>
+    <string name="null_head">숏 포지션</string>
+    <string name="remove_entrust">주문 취소 성공</string>
+    <string name="default_market">기본 주문가는 시장가입니다</string>
+    <string name="input_price_number">가격과 수량을 입력하세요</string>
+    <string name="input_ok_buy_number">올바른 매수 수량을 입력하세요</string>
+    <string name="input_ok_buy_price">올바른 매수 가격을 입력하세요</string>
+    <string name="input_ok_buy_sum">올바른 매수 총액을 입력하세요</string>
+    <string name="input_ok_sell_number">올바른 매도 수량을 입력하세요</string>
+    <string name="input_ok_sell_price">올바른 매도 가격을 입력하세요</string>
+
+
+    <string name="input_entrust_price_number">위탁 가격과 수량을 입력하세요</string>
+    <string name="number_big_zero">주문 수량은 0보다 커야 합니다</string>
+    <string name="input_ok_entrust_price">올바른 위탁 가격을 입력하세요</string>
+    <string name="input_number">수량을 입력하세요</string>
+    <string name="entrust_num_btc">위탁 수량(BTC)</string>
+    <string name="entrust_ok_btc">체결 수량(BTC)</string>
+    <string name="price_btc">가격(BTC)</string>
+    <string name="number_btc">수량(BTC)</string>
+    <string name="entrust_money">위탁 금액</string>
+    <string name="entrust_price">위탁 가격:</string>
+    <string name="usdt_account">USDT 계정</string>
+    <string name="usable">사용 가능:</string>
+    <string name="vendibility">매도 가능:</string>
+    <string name="one_zhang">1장 = </string>
+    <string name="select_multiple">배수 선택</string>
+
+
+
+    <!--钱包管理-->
+    <string name="tv_bi">코인 선택</string>
+    <string name="notChargeMoneyTip">현재 플랫폼은 입금을 지원하지 않습니다</string>
+    <string name="notMentionMoneyTip">현재 플랫폼은 출금을 지원하지 않습니다</string>
+
+    <string name="red_out">발송한 레드팩</string>
+    <string name="red_in">수령한 레드팩</string>
+    <string name="withdrawcode_out">출금 코드 출금</string>
+    <string name="withdrawcode_in">출금 코드 입금</string>
+    <string name="contract_fee">영구 선물 수수료</string>
+    <string name="contract_proit">영구 선물 수익</string>
+    <string name="contract_loss">영구 선물 손실</string>
+    <string name="option_fail">예측 계약 실패</string>
+    <string name="option_fee">예측 계약 수수료</string>
+    <string name="option_reward">예측 계약 보너스</string>
+
+    <!--充币 提币-->
+    <string name="charge_record">입금 기록</string>
+    <string name="no_remark">비고 없음</string>
+    <string name="now_link">연결 중</string>
+    <string name="node">노드</string>
+    <string name="rush1">최소 충전 금액</string>
+    <string name="rush2">최소 금액 미만의 충전은 입금 처리되지 않습니다。</string>
+    <string name="rush3">위 주소로 다른 자산을 입금하지 마세요，否则资产将不可找回。</string>
+    <string name="rush4">위 주소로 입금한 후 일정 수의 블록체인 네트워크 확인이 있어야 입금이 완료됩니다。</string>
+    <string name="rush5">입금 주소는 자주 변경되지 않으며 반복 사용이 가능합니다；변경 시 웹사이트 공지 또는 이메일로 안내해 드리겠습니다。</string>
+    <string name="rush6">작업 환경의 보안을 반드시 확인하여 정보가 변조되거나 유출되지 않도록 하세요。</string>
+    <string name="no_rush">현재 충전 주소가 없습니다. 입금하지 마세요！</string>
+    <string name="save_ok">저장 성공</string>
+    <string name="create_rush">블록체인에서 주소를 생성 중입니다. 잠시 후 내 자산 화면을 나갔다가 다시 들어와 주세요。</string>
+    <string name="rush_address">입금 주소</string>
+    <string name="rush_number">입금 수량</string>
+    <string name="Waiting_money">입금 대기 중</string>
+    <string name="fail">실패</string>
+    <string name="mention_money_record">출금 기록</string>
+    <string name="charge_money_attention">입금 시 메모(Memo)를 입력하세요</string>
+    <string name="charge_money_notification">• 위 주소로 다른 자산을 입금하지 마세요. 그렇지 않으면 자산을 복구할 수 없습니다。 \n• 위 주소로 입금한 후 일정 수의 블록체인 네트워크 확인이 있어야 입금이 완료됩니다。 \n• 입금 주소는 자주 변경되지 않으며 반복 사용이 가능합니다；변경 시 웹사이트 공지 또는 이메일로 안내해 드리겠습니다。 \n• 작업 환경의 보안을 반드시 확인하여 정보가 변조되거나 유출되지 않도록 하세요。</string>
+    <string name="mention_money_time">출금 시간</string>
+    <string name="mention_money_number">출금 수량</string>
+
+    <string name="contract_award">계약 리베이트</string>
+    <string name="level_award">동급 보상</string>
+    <string name="platform_fee_award">플랫폼 수수료 수입</string>
+    <string name="second_fail">초단기 계약 실패</string>
+    <string name="second_reward">초단기 계약 보너스</string>
+    <string name="finance_reward">재테크 이자</string>
+    <string name="pay_charge_fee">지출 자금 비용</string>
+    <string name="get_charge_fee">획득 자금 수수료</string>
+    <string name="auto_invest_buy">정기 투자 매수</string>
+    <string name="auto_invest_sell">정기 투자 매도</string>
+    <string name="locked_saving_buy">정기 상품 매수</string>
+    <string name="locked_saving_sell">정기 상품 상환</string>
+    <string name="transfer_in_coin">코인 기준 선물 이체 입금</string>
+    <string name="transfer_out_coin">코인 기준 선물 이체 출금</string>
+    <string name="transfer_in_usdt">USDT 기준 선물 이체 입금</string>
+    <string name="transfer_out_usdt">USDT 기준 선물 이체 출금</string>
+    <string name="transfer_in_second">초단기 계약 이체 입금</string>
+    <string name="transfer_out_second">초단기 계약 이체 출금</string>
+    <string name="transfer_in">현물 간 이체 입금</string>
+    <string name="transfer_out">현물 간 이체 출금</string>
+
+
+    <!--我的信息-->
+    <string name="input_Alipay">알리페이 계정을 입력하세요</string>
+    <string name="input_fund_pwd">올바른 자금 비밀번호를 입력하세요</string>
+    <string name="input_code">인증 코드를 입력하세요</string>
+    <string name="input_wechat_account">Telegram 계정을 입력하세요</string>
+    <string name="input_qq_account">QQ 계정을 입력하세요</string>
+    <!--登录-->
+    <string name="username_shuru_regist">휴대폰 번호를 입력하세요</string>
+    <string name="setting_gather_type">수금 방식을 설정하세요. 반드시 본인 실명 계정을 사용하세요</string>
+    <!--注册-->
+    <string name="email_shuru">이메일을 입력하세요</string>
+    <!--    法币-->
+    <string name="status_1">거래자가 주문을 수락하기를 기다리는 중...</string>
+    <string name="status_2">거래자가 주문을 수락했습니다. 가능한 한 빨리 결제해 주세요</string>
+    <string name="status_3">거래자의 코인 송금을 기다리는 중...</string>
+    <string name="status_4">축하합니다! 주문이 완료되었습니다!</string>
+    <string name="status_5">거래자가 주문을 수락했고 결제 중입니다...</string>
+    <string name="status_6">거래자가 결제를 완료했습니다. 코인 송금 확인 중입니다...</string>
+    <string name="transfer_to_account">아래 거래자 계좌로 송금해 주세요</string>
+    <string name="receive">아래 귀하의 계정으로 거래자의 송금이 입금됩니다</string>
+    <string name="timed_out">주문이 시간 초과되었습니다</string>
+    <string name="time_remaining">남은 시간</string>
+    <string name="fen">분</string>
+    <string name="miao">초</string>
+    <string name="up_appeal">결제 후 30분이 지난 뒤에 이의를 제기해 주세요</string>
+    <string name="replicated">복사되었습니다</string>
+    <string name="merchants_certification">상인 인증</string>
+    <string name="apply_merchant">상인 신청</string>
+    <string name="publish_advertising">광고 게시</string>
+    <string name="recheck">재심사</string>
+    <string name="legal_agreement1">읽고 동의합니다</string>
+    <string name="legal_agreement2">《인증 상인 계약》</string>
+    <string name="legal_agreement3">사용자 약관</string>
+    <string name="apply_immediately">지금 신청</string>
+    <string name="phone">휴대폰</string>
+    <string name="input_phone">휴대폰 번호를 입력하세요</string>
+    <string name="Currency_deposit">보증금 코인</string>
+    <string name="deposit_number">보증금 수량</string>
+    <string name="my_asset_attest">개인 디지털 자산 증명</string>
+    <string name="number_asset_attest">디지털 자산 거래 증명</string>
+    <string name="no_upload">업로드되지 않음</string>
+
+    <!--    web-->
+    <string name="help">도움말</string>
+    <string name="details">상세</string>
+    <string name="web_url">habibi.exchange</string>
+    <string name="web_tv1">글로벌 암호화 자산 거래 플랫폼</string>
+    <string name="web_tv2">당신의 디지털 자산 관리 전문가</string>
+    <string name="web_share">공유</string>
+
+
+
+    <!--我的广告-->
+    <string name="up_shelf">판매 시작</string>
+    <string name="down_shelf">판매 중지</string>
+    <string name="Alipay">알리페이</string>
+    <string name="wechat">위챗</string>
+    <string name="unionpay">은련</string>
+    <string name="cause">사유</string>
+    <string name="up_picture">모든 정보를 입력했고 모든 이미지를 업로드했는지 확인하세요</string>
+    <string name="read_agreement">먼저 약관을 읽고 동의에 체크하세요</string>
+    <string name="message_list">메시지 목록</string>
+
+    <!--app升级提示-->
+    <string name="up_app">\n앗! 앱이 업데이트되었습니다!\n최신 버전으로 빠르게 업데이트해 주세요. 업데이트하지 않으면 사용 경험과 자산 안전에 영향을 줄 수 있습니다！</string>
+
+    <!--关于我们-->
+    <string name="about_title1">\nHABIBI 소개\n</string>
+    <string name="about_title2">\nHABIBI 이념\n</string>
+    <string name="about_title3">\nHABIBI 목표\n</string>
+    <string name="about_title4">\n문의하기\n</string>
+    <string name="about_email">이메일: support@habibi.exchange</string>
+    <string name="about_gang">HABIBI 공식 커뮤니티</string>
+
+    <!--    身份认证-->
+    <string name="up_you_picture">신분증 사진을 촬영하여 업로드하세요</string>
+    <string name="look_sample_graph">클릭하여 예시 이미지를 확인하세요</string>
+
+    <!--    k线-->
+    <string name="high">고가</string>
+    <string name="low">저가</string>
+
+    <string name="username_login">계정</string>
+    <string name="username_shuru_login">휴대폰 번호/이메일을 입력하세요</string>
+
+
+    <string-array name="k_line_data">
+        <item>시간</item>
+        <item>시가</item>
+        <item>고가</item>
+        <item>저가</item>
+        <item>종가</item>
+        <item>등락액</item>
+        <item>등락률</item>
+        <item>거래량</item>
+    </string-array>
+
+    <!--   期权 -->
+    <string name="option">옵션</string>
+    <string name="text_use_balance">사용 가능한 잔액</string>
+    <string name="text_current_delivery">현재 결제</string>
+    <string name="text_history_delivery">과거 결제</string>
+    <string name="text_buy_up_total">매수 총액</string>
+    <string name="text_buy_down_total">매도 총액</string>
+    <string name="text_my_storehouse">나의 포지션</string>
+    <string name="text_look_up">상승 매수</string>
+    <string name="text_look_down">하락 매수</string>
+    <string name="text_look_up_1">상승 전망</string>
+    <string name="text_look_down_1">하락 전망</string>
+    <string name="text_open_price">개시가</string>
+    <string name="text_now_price">현재가</string>
+    <string name="text_open_money">진입 금액</string>
+    <string name="text_forecast_direction">예측 방향</string>
+    <string name="text_forecast_result">예측 결과</string>
+    <string name="text_bonuses">보너스 수량</string>
+    <string name="text_open_fee">진입 수수료</string>
+    <string name="text_reward_fee">수수료 공제</string>
+    <string name="please_select_number">베팅 수량을 선택하세요</string>
+    <string name="use_money_dissatisfy">사용 가능한 잔액이 부족합니다！</string>
+    <string name="nos">제</string>
+    <string name="expect">회</string>
+    <string name="forecast_cycle">이번 예측 주기:</string>
+    <string name="underway">진행 중</string>
+    <string name="tv_open_time">개장 시간:</string>
+    <string name="tv_open_price">개장 가격:</string>
+    <string name="tv_buy_up_total">매수 총액:</string>
+    <string name="tv_receive_time">마감 시간:</string>
+    <string name="tv_receive_price">마감 가격:</string>
+    <string name="tv_buy_down_total">매도 총액:</string>
+
+
+
+
+
+    <string name="submit_ok">제출 성공</string>
+    <string name="Account_rights">계정 자산</string>
+    <string name="may_money">사용 가능 증거금</string>
+    <string name="use_money">사용 중인 증거금</string>
+    <string name="freeze_money">동결 증거금</string>
+    <string name="Wallet_Overturn">자산 이체</string>
+    <string name="tv_record">기록</string>
+    <string name="tv_from">출금 계정</string>
+    <string name="tv_to">입금 계정</string>
+    <string name="tv_constract_account">영구 선물 계정</string>
+    <string name="tv_balance">잔액</string>
+    <string name="tv_currency">코인 종류</string>
+    <string name="tv_overturn_number">이체 수량</string>
+    <string name="tv_input_overturn_number">이체 수량을 입력하세요</string>
+    <string name="tv_overturn">이체</string>
+    <string name="tv_select_account">계정 선택</string>
+    <string name="tv_select_coin">코인 선택</string>
+    <string name="tv_no_more">더 이상 없습니다</string>
+    <string name="tv_switch_more">네트워크를 전환하여 다시 시도하거나 시스템이 점검 중입니다（진행 상황은 PC 웹사이트에서 확인하세요）。</string>
+    <string name="tv_no_network">모바일 네트워크에 연결되지 않았습니다. 네트워크를 확인하거나 변경하세요。</string>
+    <string name="tv_examine_network">모바일 네트워크를 확인하세요</string>
+    <string name="tv_quit">나가기</string>
+    <string name="tv_visit1">LIFE가 연락처에 접근하도록 허용하면 더 좋은 사용 경험을 얻을 수 있습니다。</string>
+    <string name="tv_visit2">LIFE가 카메라 권한을 사용하도록 허용하면 더 좋은 사용 경험을 얻을 수 있습니다。</string>
+    <string name="tv_fill_number">수량을 입력하세요</string>
+    <string name="tv_uploading">업로드 완료</string>
+    <string name="tv_affirm_uploading_picture">모든 이미지를 업로드했는지 확인하세요</string>
+    <string name="text_clear_fu_kuan">수금 방식을 선택하세요</string>
+    <string name="no_select">선택 취소</string>
+    <string name="tv_affirm">확인</string>
+    <string name="tv_send_ok">전송 성공</string>
+    <string name="tv_send_fail">전송 실패</string>
+    <string name="tv_need_address">해당 코인은 입금 주소 Memo를 입력해야 합니다. 확인해 주세요！</string>
+    <string name="tv_message_deficiency">정보 입력이 완전하지 않습니다！</string>
+    <string name="Parse_error">파싱 오류</string>
+    <string name="no_choice">지금은 선택하지 않음</string>
+    <string name="constract">영구</string>
+    <string name="input_remark">출금 메모/Memo를 입력하세요</string>
+    <string name="security_settings">보안 설정</string>
+    <string name="my_safety">계정 보안을 위해 실명 인증 완료 후에만 거래가 가능합니다！</string>
+    <string name="open_access">권한 활성화 안내</string>
+    <string name="open_address_access">연락처의 휴대폰 주소록 권한을 어떻게 켜나요？</string>
+    <string name="shouldfee">지불 수수료</string>
+    <string name="discountfee">차감 수수료</string>
+    <string name="realfee">실제 지불 수수료</string>
+    <string name="select_currency">코인을 선택하세요</string>
+    <string name="discharged">해제</string>
+    <string name="affirm_submit">제출 확인</string>
+    <string name="no_free">즐겨찾기가 없습니다</string>
+    <string name="now_loading">로딩 중...</string>
+    <string name="loading_bottom">더 이상 내용이 없습니다</string>
+    <string name="qr_code">QR 코드</string>
+    <string name="save_qr_code">길게 눌러 QR 코드를 앨범에 저장할 수 있습니다</string>
+    <string name="now_loading_center">로딩 중입니다</string>
+    <string name="Permission_not_open">권한이 활성화되어 있지 않습니다</string>
+    <string name="Permission_ok">LIFE가 연락처에 접근하도록 허용하면 더 좋은 사용 경험을 얻을 수 있습니다。</string>
+    <string name="look_setting">설정 방법 보기</string>
+    <string name="share_posters">포스터 공유</string>
+    <string name="posters">포스터를 한 장 선택하세요</string>
+    <string name="coinCurrency">현물 거래</string>
+
+    <!--   理财 -->
+    <string name="financing">수시 예금</string>
+    <string name="perpetual">영구 선물</string>
+    <string name="option_1">옵션 계약</string>
+    <string name="indemnity_rules">보상 규칙</string>
+    <string name="position">보유 포지션</string>
+    <string name="buy_up">상승 매수</string>
+    <string name="buy_down">하락 매수</string>
+    <string name="order_confirmation">주문 확인</string>
+    <string name="name_1">이름</string>
+    <string name="direction_1">방향</string>
+    <string name="current_price">현재가</string>
+    <string name="trading_mode">거래 모드</string>
+    <string name="minimum_amount_5">최소 금액 5</string>
+    <string name="available_quantity">사용 가능 수량</string>
+    <string name="confirm_order">주문 확인</string>
+    <string name="order_number">주문 번호</string>
+    <string name="order_time_1">주문 시간</string>
+    <string name="contract_1">위탁 계약</string>
+    <string name="contract_direction">위탁 방향</string>
+    <string name="quantity">주문 수량</string>
+    <string name="wealth_management_account">재테크 계정</string>
+    <string name="select_coin">코인 선택</string>
+    <string name="rate">이율</string>
+    <string name="financing_quantity">재테크 수량</string>
+    <string name="financing_hint">재테크 수량을 입력하세요</string>
+    <string name="position_record">포지션 기록</string>
+    <string name="close_position_record">청산 기록</string>
+    <string name="reparation">보상</string>
+    <string name="countdown_liquidation">청산 카운트다운</string>
+    <string name="closseprice">결산 가격</string>
+    <string name="profit_loss">손익</string>
+    <string name="yes_1">예</string>
+    <string name="no_1">아니요</string>
+    <string name="accumulated_interest">누적 이자 계산</string>
+    <string name="Interest">누적 이자</string>
+    <string name="update_time">업데이트 시간</string>
+    <string name="coin">코인 종류</string>
+    <string name="transfer_1">입금</string>
+    <string name="financial_hint">최소 투자 수량을 입력하세요</string>
+    <string name="close">닫기</string>
+    <string name="countdown">청산 카운트다운</string>
+    <string name="reparation_Time">보상 기간</string>
+    <string name="number_single">회차 수</string>
+    <string name="number_hint">수량을 입력하세요</string>
+    <string name="please_enter_the_invitation_code">초대 코드를 입력하세요</string>
+    <string name="my_customer_service">나의 고객센터</string>
+    <string name="copy_invitation_code">초대 코드 복사</string>
+    <string name="option_contract_account">초단기 계약</string>
+    <string name="perpetual_contract_currency">영구 선물 코인</string>
+    <string name="option_contract_currency">초단기 계약 코인</string>
+
+    <string name="contract_rebate">계약 리베이트</string>
+    <string name="peer_reward">동급 보상</string>
+    <string name="platform_fee_income">플랫폼 수수료 수입</string>
+    <string name="second_contract_failed">초단기 계약 실패</string>
+    <string name="second_contract_bonus">초단기 계약 보너스</string>
+    <string name="financial_interest">재테크 이자</string>
+    <string name="second_contract">초단기 계약</string>
+    <string name="second_contract_account">초단기 계약 계정</string>
+
+
+
+
+    <string name="my_participated">내가 참여한</string>
+    <string name="my_miner">나의 채굴기</string>
+    <string name="my_lock">나의 락업</string>
+    <string name="innovation_lab">혁신 실험실</string>
+    <string name="string_type">유형</string>
+    <string name="subscription_unit">청약 단위</string>
+    <string name="subscription_num">청약 수량</string>
+    <string name="turnover">거래액</string>
+    <string name="participating_currency">참여 코인</string>
+    <string name="creation_time">생성 시간</string>
+    <string name="not_deployed">미배포</string>
+    <string name="yes_deployed">배포됨</string>
+    <string name="yes_revoked">철회됨</string>
+    <string name="pending_deal">체결 대기</string>
+    <string name="deal_done">체결 완료</string>
+    <string name="first_rush">첫 출시 선착순 구매</string>
+    <string name="starting_share">첫 출시 분배</string>
+    <string name="hold_positions_to_share">보유량 분배</string>
+    <string name="free_subscription">자유 청약</string>
+    <string name="cloud_mining_machine_subscription">클라우드 채굴기 청약</string>
+    <string name="lock_up">락업</string>
+    <string name="unknown">알 수 없음</string>
+    <string name="mining">채굴 중</string>
+    <string name="string_over">종료됨</string>
+    <string name="string_day">일</string>
+    <string name="string_day_new">/일</string>
+    <string name="output_currency">산출 코인</string>
+    <string name="poroduction_cycle">산출 주기</string>
+    <string name="mining_time">채굴 기간</string>
+    <string name="mined_time">채굴 완료 시간</string>
+    <string name="basic_capacity">기본 채굴량</string>
+    <string name="actual_capacity">실제 채굴량</string>
+    <string name="releasing">락업 해제 중</string>
+    <string name="to_be_released">해제 예정</string>
+    <string name="release_currency">해제 코인</string>
+    <string name="total_lock_up">총 락업 수량</string>
+    <string name="total_release_period">총 해제 기간</string>
+    <string name="released_period">해제된 기간</string>
+    <string name="base_release">기본 해제</string>
+    <string name="actual_release">실제 해제</string>
+    <string name="the_production_capacity_of_this_mining">이 채굴기의 채굴 능력은 친구 초대를 통해 향상될 수 있으며, 친구 1명이 채굴기를 교환할 때마다 채굴 능력이 1000% 증가하고, 최대 100000%까지 상승합니다</string>
+    <string name="string_all">전체</string>
+    <string name="about_to_start">곧 시작</string>
+    <string name="string_in_progress">진행 중</string>
+    <string name="string_distributing">배분 중</string>
+    <string name="string_completed">완료됨</string>
+    <string name="string_schedule">진행률</string>
+    <string name="total_activity">총 이벤트 수량</string>
+    <string name="starting_time">시작 시간:</string>
+    <string name="string_end_time">종료 시간:</string>
+    <string name="laboratory_details">실험실 상세</string>
+    <string name="string_status">상태</string>
+    <string name="subscription_type">청약 유형</string>
+    <string name="release_type">해제 유형</string>
+    <string name="release_details">해제 상세</string>
+    <string name="release_ratio">해제 비율</string>
+    <string name="lock_up_threshold">락업 최소 한도</string>
+    <string name="release_multiple">해제 배수</string>
+    <string name="subscription_price">청약 가격</string>
+    <string name="activity_currency">이벤트 코인</string>
+    <string name="accept_currency">수령 코인</string>
+    <string name="personal_purchase_limit">개인 최대 참여 횟수</string>
+    <string name="individual_purchase_limit">개인 최대 참여 수량</string>
+    <string name="need_first_level_friends">필요한 1단계 친구 수</string>
+    <string name="start_time_new">시작 시간</string>
+    <string name="end_time_new">종료 시간</string>
+    <string name="quantity_purchased">구매 완료 수량</string>
+    <string name="the_remaining_amount">남은 수량</string>
+    <string name="my_participating_positions">내 참여 보유량</string>
+    <string name="participate_in_thetotal">이벤트 참여 총 보유량</string>
+    <string name="activities_to_be_locked">*【보유량 분배】 유형 이벤트에 참여하려면 이벤트 종료까지 락업이 필요합니다</string>
+
+    <string name="my_available_balance">나의 사용 가능 잔액</string>
+    <string name="participate_now">지금 참여</string>
+    <string name="string_notice">주의:</string>
+    <string name="string_notice_content">1、【보유량 분배】, 【자유 청약】, 【클라우드 채굴기 청약】, 【락업】 유형 이벤트에 참여 신청을 제출하면 자산이 동결되며, 이벤트 종료 후 해제 또는 락업 해제가 됩니다\n2、위 유형의 이벤트에 참여한 후에는 사용자가 참여 신청을 취소할 수 없습니다\n3、프로젝트 측 또는 기타 불가항력 사유로 이벤트가 취소될 경우, 동결된 자산은 원래 경로로 반환됩니다</string>
+    <string name="the_final_interpretation_right">* 본 이벤트의 최종 해석 권한은 HABIBI(www.habibi.exchange)에 있습니다</string>
+    <string name="please_enter_the_locked_position">락업 수량을 입력하세요</string>
+    <string name="please_enter_the_exchange_amount">교환 수량을 입력하세요</string>
+    <string name="please_enter_the_quantity">수량을 입력하세요</string>
+    <string name="quantity_cannot_be_0">수량은 0이 될 수 없습니다</string>
+    <string name="insufficient_balance"> 잔액이 부족합니다！</string>
+    <string name="the_exchange_amount_cannot_be_minimum_exchange_amount"> 교환 수량은 최소 교환 수량보다 작을 수 없습니다！</string>
+    <string name="cannot_be_greater_than_the_maximum_purchase_limit"> 교환 수량은 최대 한도를 초과할 수 없습니다！</string>
+    <string name="maximum_number_of_personal_purchase_limits"> 참여 횟수가 개인 최대 한도를 초과했습니다！</string>
+    <string name="first_online_rush_to_buy">첫 상장(선착순 구매)</string>
+    <string name="first_online_even_split">첫 상장(균등 분배)</string>
+    <string name="string_lock_release">락업 해제</string>
+    <string name="string_equal_releasee">동일 금액 해제</string>
+    <string name="proportional_release">비례 해제</string>
+    <string name="rlease_date">특정 날짜 해제</string>
+    <string name="periodic_release">주기적 해제</string>
+    <string name="monthly_release">월 단위 해제</string>
+    <string name="years_of_release">연 단위 해제</string>
+    <string name="string_bei">배</string>
+    <string name="currency_required_to_hold_positions">보유 요구 코인</string>
+    <string name="string_ci">회</string>
+    <string name="string_bu_xian">제한 없음</string>
+    <string name="enter_the_number_of_exchanges">교환 수량 입력</string>
+    <string name="enter_the_number_of_miners_purchased">구매할 채굴기 수 입력</string>
+    <string name="enter_the_number_of_locked_positions">락업 수량 입력</string>
+    <string name="my_current_position_can_be_shared">현재 내 보유량으로 분배 가능한 수량 약:</string>
+    <string name="please_enter_verification_code">인증 코드를 입력하세요</string>
+    <string name="string_miao">초</string>
+    <string name="safety_verification">보안 인증</string>
+    <string name="click_to_get">클릭하여 받기</string>
+    <string name="invitation_reward">초대 보상</string>
+    <string name="string_source">출처:</string>
+    <string name="direct_push">직접 추천</string>
+    <string name="string_indirect">간접 추천</string>
+    <string name="string_coins">현물</string>
+    <string name="string_laboratory">실험실</string>
+
+    <string name="rebate_details">리베이트 내역</string>
+    <string name="string_dcoin_Lab">HABIBI 실험실 ● 혁신 성과 공유</string>
+    <string name="open_laboratory_for_situation">투자자, 프로젝트 팀, 거래소 등이 함께 윈윈하는 개방형 실험실</string>
+    <string name="innovation_management">혁신 관리</string>
+    <string name="currency_management">현물 관리</string>
+    <string name="click_to_enter">클릭하여 입장</string>
+
+
+    <string name="recharge_title">%s 입금</string>
+    <string name="recharge_address">입금 주소</string>
+    <string name="tip_recharge_change_net">메인 네트워크를 선택하면 주소를 받을 수 있습니다</string>
+    <string name="main_net">메인넷</string>
+    <string name="hint_rechage_net">메인넷을 선택하세요</string>
+    <string name="address">지갑 주소</string>
+    <string name="binance_smart_chain">%s 입금 주소가 없습니다. 버튼을 눌러 입금 주소를 생성하세요。</string>
+    <string name="get_address">주소 받기</string>
+    <string name="can_not_rechage">현재 입금 기능을 사용할 수 없습니다</string>
+
+    <string name="change_net_work">네트워크 선택</string>
+    <string name="tip_dialog_change_network">선택한 입금 메인넷이 출금 시 선택한 메인넷과 동일한지 꼭 확인하세요. 그렇지 않으면 자산이 손실될 수 있습니다。</string>
+    <string name="charge_tip_bottom">최소 입금 수량: %s, 최소 수량 미만의 입금은 반영되지 않습니다.\n위 주소로 다른 자산을 입금하지 마십시오. 그렇지 않으면 자산을 복구할 수 없습니다.\n위 주소로 입금한 후 전체 블록체인 네트워크 노드의 확인이 필요합니다.\n입금 주소는 자주 변경되지 않으며 반복 입금이 가능합니다. 변경 사항이 있는 경우 웹사이트 공지 또는 이메일을 통해 알려드립니다.\n컴퓨터 및 브라우저 보안을 반드시 확인하여 정보 변조 또는 유출을 방지하십시오.</string>
+    <string name="tip_qj_6">저장 성공</string>
+    <string name="password_title">보안 인증</string>
+    <string name="withdraw_title">%s 출금</string>
+    <string name="withdraw_tip_bottom">최소 출금 수량: %s \n자금 안전을 보장하기 위해 출금에 대한 수동 심사를 진행하오니 잠시만 기다려 주십시오.\n계정 정보 및 기기 보안을 반드시 확인하여 정보 변조 또는 유출을 방지하십시오.</string>
+    <string name="balance_get_erroe">잔액 조회 오류</string>
+    <string name="select_net_work">메인넷을 선택하세요</string>
+    <string name="withdraw_error">올바른 출금 금액을 입력하세요</string>
+    <string name="min_with_draw_num">최소 출금 수량%s</string>
+    <string name="max_withdraw_tip">최대 출금 수량为:%s</string>
+    <string name="balance_no_enough">잔액이 부족합니다. 다시 입력하세요</string>
+    <string name="permission">관련 권한을 가져오지 못해 일부 기능을 사용할 수 없습니다. 설정 페이지에서 수동으로 권한을 허용해야 합니다</string>
+    <string name="souquan">권한 설정으로 이동</string>
+    <string name="withdraw_hint">출금 수량을 입력하세요</string>
+
+    <string name="google_verificare">Google 인증</string>
+    <string name="start_google_verificare">Google 인증 켜기</string>
+    <string name="bind_google_verificare">Google 인증 연동</string>
+    <string name="unbind_google_verificare">Google 인증 해제</string>
+    <string name="string_google_code">Google 인증 코드</string>
+    <string name="string_input_google_code">Google 인증 코드를 입력하세요</string>
+    <string name="open_google_authenticator">*Google Authenticator를 열고, 「+」, 「설정 키 입력」을 선택한 뒤 계정명과 아래 키를 입력하여 인증 코드를 받으세요</string>
+    <string name="after_adding_successfully">*추가가 완료되면 제한 시간이 있는 일회용 인증 코드를 받게 되며, 시간 내에 입력해야 합니다</string>
+    <string name="key_is_empty">키가 비어 있습니다</string>
+    <string name="please_enter_your_password">로그인 비밀번호를 입력하세요</string>
+    <string name="unbind_successfully">연동 해제 성공</string>
+
+
+    <string-array name="contract_top_tab">
+        <item>USDT 기준 선물</item>
+        <item>코인 기준 선물</item>
+        <item>옵션 계약</item>
+    </string-array>
+
+    <string-array name="home_two_top_tab_new">
+        <item>즐겨찾기</item>
+        <item>현물</item>
+        <item>USDT 기준 선물</item>
+        <item>코인 기준 선물</item>
+    </string-array>
+
+    <string-array name="home_two_top_tab_two">
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string name="string_he_yue">선물</string>
+    <string name="coin_margined_contracts">코인 기준 선물</string>
+    <string name="coin_u_contracts">USDT 기준 선물</string>
+    <string name="string_bi_constract">거래</string>
+    <string name="spot_account">현물 계정</string>
+    <string name="bibi_account">현물 계정</string>
+    <string name="tv_constract_account_bi">코인 선물 계정</string>
+    <string name="perpetual_contract_currency_bi">코인 선물 코인</string>
+    <string name="funding_rate_countdown">펀딩 비율/카운트다운</string>
+
+    <string name="tv_contract_currency">선물 코인</string>
+    <string name="u_standard_ontract_ccount">USDT 기준 선물 계정</string>
+    <string name="coin_margined_contract_account">코인 기준 선물 계정</string>
+    <string name="nation_name">미국</string>
+    <string name="account_opening_bank">계좌 개설 은행을 입력하세요</string>
+    <string name="string_strong_parity">강제 청산가</string>
+
+
+    <string name="string_china">중국</string>
+    <string name="safe_convenient_and_fast">안전하고 편리하며 빠른 디지털 자산 매매 서비스를 제공합니다</string>
+    <string name="become_a_merchant">상인 신청</string>
+    <string name="string_yue_nan">베트남어</string>
+    <string name="string_yin_di">힌디어</string>
+
+
+    <string name="flash_exchange">교환</string>
+    <string name="string_from">보내는 계정</string>
+    <string name="please_enter_the_exchange_amount_new">교환 수량을 입력하세요</string>
+    <string name="string_maximum">최대</string>
+    <string name="available_assets">사용 가능한 자산:</string>
+    <string name="string_to">받는 계정</string>
+    <string name="preview_redemption_results">교환 결과 미리보기</string>
+    <string name="please_select_exchange_currency">교환할 코인을 선택하세요</string>
+    <string name="please_select_the_currency_to_be_converted">교환 대상 코인을 선택하세요</string>
+    <string name="select_currency_new">코인 선택</string>
+    <string name="confirm_exchange">교환 확인</string>
+    <string name="you_will_receive">수령 예정</string>
+    <string name="string_exchange">교환</string>
+    <string name="convert_to">~로 교환</string>
+    <string name="string_rate">수수료율</string>
+    <string name="please_get_a_quote_again">견적이 만료되었습니다. 다시 견적을 받으세요</string>
+    <string name="refresh_reset">새로고침 및 재설정</string>
+    <string name="exchange_successfully">교환 성공</string>
+    <string name="return_to_home_page">홈으로 돌아가기</string>
+    <string name="view_history">기록 보기</string>
+    <string name="exchange_history">교환 기록</string>
+    <string name="failed_to_get_exchange_rate">환율 조회에 실패했습니다. 다시 시도하세요</string>
+    <string name="string_usd">미국</string>
+    <string name="online_service">온라인 고객센터</string>
+
+
+    <string name="contact_the_sellor">판매자에게 연락</string>
+    <string name="account_login">계정 로그인</string>
+    <string name="please_enter_the_correct_email_account">올바른 이메일 계정을 입력하세요</string>
+
+
+    <string name="string_title_ding_qi">정기</string>
+    <string name="string_title_ding_tou">정기 투자</string>
+    <string name="string_financial_management">재테크</string>
+    <string name="estimated_total_value">예상 총 가치</string>
+    <string name="total_revenue">총 수익(USD)</string>
+    <string name="apply_for_wealth_management_products">재테크 상품 신청</string>
+    <string name="annualized_rate_of_return">연 환산 수익률</string>
+    <string name="expected_earnings">예상 수익</string>
+    <string name="investment_cycle">투자 기간</string>
+    <string name="cumulative_investment_amount">누적 투자 금액</string>
+    <string name="number_of_holdings">보유 수량</string>
+    <string name="average_cost">평균 매입가</string>
+    <string name="unrealized_profit_and_loss">미실현 손익</string>
+    <string name="string_next_time">다음 정기 투자 시간</string>
+    <string name="plan_start_time">계획 시작 시간</string>
+    <string name="string_every_day">매일</string>
+    <string name="string_weekly">매주</string>
+    <string name="string_per_month">매월</string>
+    <string name="application_amount">신청 금액</string>
+    <string name="the_minimum_amount_is">최소 금액为</string>
+    <string name="string_cycle">반복 주기</string>
+    <string name="string_repeat_on">반복 요일</string>
+    <string name="string_local_time">현지 시간</string>
+    <string name="your_first_scheduled_investment_will_be_at">첫 정기 투자는 다음 시간에 실행됩니다</string>
+    <string name="string_start">시작</string>
+    <string name="string_overview">개요</string>
+    <string name="amount_of_each_fixed_investment">매회 정기 투자 금액</string>
+    <string name="date_of_first_scheduled_investment">첫 정기 투자 날짜</string>
+    <string name="please_enter_the_application_amount">신청 금액을 입력하세요</string>
+    <string name="the_minimum_application_amount_is">최소 신청 금액为</string>
+    <string name="string_duration_days">기간(일)</string>
+    <string name="string_text_use_balance">사용 가능 잔액:</string>
+    <string name="string_annualized_new">(--% 연 환산)</string>
+    <string name="subscription_lower_limit">청약 하한</string>
+    <string name="effective_date">발효일</string>
+    <string name="string_nian_hua">% 연 환산</string>
+    <string name="historical_roi">과거 투자 수익률</string>
+    <string name="string_3_years">3년</string>
+    <string name="string_1_years">1년</string>
+    <string name="string_june">6월</string>
+    <string name="string_march">3월</string>
+    <string name="string_spot_price">현물 가격</string>
+    <string name="create_a_plan">계획 생성</string>
+    <string name="fixed_investment_date">정기 투자 날짜</string>
+    <string name="fixed_currency">정기 투자 코인</string>
+    <string name="fixed_investment_quantity">정기 투자 수량</string>
+    <string name="transaction_rate">거래 수수료율</string>
+    <string name="periodic_details">정기 상품 상세</string>
+    <string name="string_term_days">기간(일)</string>
+    <string name="string_nian_hua_new">연 환산</string>
+    <string name="string_value_date">이자 계산 시작일</string>
+    <string name="string_redemption_day">상환일</string>
+    <string name="string_interest">이자</string>
+    <string name="history_record">이력 기록</string>
+    <string name="string_application">신청</string>
+    <string name="string_income">수익</string>
+
+
+    <!-- 权限相关 -->
+    <string name="camera_permission_denied">카메라 권한이 거부되어 사진 촬영 기능을 사용할 수 없습니다</string>
+    <string name="storage_permission_denied">저장소 권한이 거부되어 이미지를 선택할 수 없습니다</string>
+    <string name="camera_permission_permanently_denied">카메라 권한이 영구적으로 거부되었습니다. 설정에서 수동으로 권한을 허용하세요</string>
+    <string name="storage_permission_permanently_denied">저장소 권한이 영구적으로 거부되었습니다. 설정에서 수동으로 권한을 허용하세요</string>
+    <string name="permission_denied">권한이 거부되었습니다</string>
+    <string name="permission_permanently_denied">권한이 영구적으로 거부되었습니다. 설정에서 권한을 허용하세요</string>
+
+    <!-- 相机和图片处理相关 -->
+    <string name="camera_save_failed">카메라 사진 저장 실패</string>
+    <string name="take_photo_cancelled">촬영이 취소되었습니다</string>
+    <string name="select_image_cancelled">이미지 선택이 취소되었습니다</string>
+    <string name="select_image_failed">이미지 선택 실패</string>
+    <string name="invalid_image_uri">잘못된 이미지 주소입니다</string>
+    <string name="open_image_failed">이미지 열기 실패</string>
+    <string name="decode_image_failed">이미지 디코딩 실패</string>
+    <string name="process_image_failed">이미지 처리 실패</string>
+    <string name="photo_file_not_found">사진 파일을 찾을 수 없습니다</string>
+    <string name="photo_file_empty">사진 파일이 비어 있습니다. 다시 촬영해 주세요</string>
+    <string name="decode_photo_failed">사진 디코딩 실패</string>
+    <string name="process_photo_failed">사진 처리 실패</string>
+    <string name="process_photo_error">사진 처리 중 오류가 발생했습니다</string>
+    <string name="invalid_bitmap">잘못된 이미지 데이터입니다</string>
+    <string name="convert_image_failed">이미지 변환 실패</string>
+    <string name="upload_image_error">이미지 업로드 중 오류</string>
+    <string name="resize_photo_failed">이미지 크기 조정 실패</string>
+    <string name="invalid_photo_dimensions">잘못된 이미지 크기입니다</string>
+    <string name="insufficient_memory">메모리가 부족합니다. 더 작은 이미지로 촬영해 보세요</string>
+    <string name="create_photo_file_failed">사진 파일 생성 실패</string>
+    <string name="create_photo_file_error">사진 파일 생성 중 오류가 발생했습니다</string>
+    <string name="no_camera_app">카메라 앱을 찾을 수 없습니다</string>
+    <string name="camera_start_failed">카메라 실행 실패, 다시 시도하세요</string>
+    <string name="library_file_exception">이미지 파일 읽기 예외</string>
+    <string name="unknown_error">알 수 없는 오류</string>
+    <string name="avatar_upload_success">프로필 사진 업로드 성공</string>
+    <string name="payment_method">수금 방식</string>
+    <string name="add_string">추가</string>
+    <string name="confirm_string">확인</string>
+    <string name="all_string">모든 수금 방식</string>
+    <string name="update_bank">%s 업데이트</string>
+    <string name="add_bank">%s 추가</string>
+    <string name="add_bank_tip">안내: 디지털 자산을 판매할 때 선택한 수금 방식이 구매자에게 표시됩니다. 정보를 정확히 입력했는지 확인하세요。</string>
+    <string name="telegram">Telegram</string>
+    <string name="fund_password">자금 비밀번호</string>
+
+    <string name="withdraw_mem">출금 메모/Memo를 입력하세요</string>
+    <string name="withdraw_tip">• 위 주소로 다른 자산을 입금하지 마세요. 그렇지 않으면 자산을 복구할 수 없습니다。 \n• 위 주소로 입금한 후 일정 수의 블록체인 네트워크 확인이 있어야 입금이 완료됩니다。 \n• 입금 주소는 자주 변경되지 않으며 반복 사용이 가능합니다；변경 시 웹사이트 공지 또는 이메일로 안내해 드리겠습니다。 \n• 작업 환경의 보안을 반드시 확인하여 정보가 변조되거나 유출되지 않도록 하세요。</string>
+    <string name="resetYourPassword">계정 비밀번호 재설정</string>
+    <string name="heloCenter">도움말</string>
+    <string name="oldPassword">기존 비밀번호</string>
+    <string name="enterOldPassword">기존 비밀번호를 입력하세요</string>
+    <string name="enterNewPassword">새 비밀번호를 입력하세요</string>
+    <string name="enterReNewPassword">새 비밀번호를 다시 입력하세요</string>
+    <string name="uploadLabel">업로드</string>
+    <string name="feedImportant">이는 저희에게 매우 중요합니다</string>
+    <string name="termsService">이용 약관</string>
+    <string name="privacyPolicy">개인정보 처리방침</string>
+    <string name="totalAssets">총 자산</string>
+    <string name="assetsLabel">자산</string>
+    <string name="tradingHistory">현물</string>
+    <string name="favorites">즐겨찾기</string>
+    <string name="priceChange">등락</string>
+    <string name="hotLabel">인기</string>
+    <string name="depthLabel">호가 깊이</string>
+    <string name="limitOrder">지정가 주문</string>
+    <string name="limitOrderMark">고정된 가격으로 매수 또는 매도합니다</string>
+    <string name="marketOrder">시장가 주문</string>
+    <string name="marketOrderMark">현재 시장의 최적 가격으로 빠르게 매수 또는 매도합니다</string>
+    <string name="exclusive_b">전용 거래 구역</string>
+    <string name="exclusive_c">더 낮은 수수료</string>
+    <string name="exclusive_d">1:1 서비스</string>
+    <string name="exclusiveOne">상인 전용 거래 카운터로 거래 성공률을 높입니다</string>
+    <string name="exclusiveTwo">더 낮은 수수료로 거래 비용을 절감합니다</string>
+    <string name="exclusiveThree">전담 고객센터가 1:1 맞춤 서비스를 제공합니다</string>
+    <string name="buyCrypto">코인 구매</string>
+    <string name="symbolName">코인</string>
+    <string name="searchLabel">검색</string>
+    <string name="positionsLabel">위탁</string>
+    <string name="spotLabel">현물</string>
+    <string name="convertLabel">교환</string>
+    <string name="referralLabel">추천</string>
+    <string name="myLoyaltyPoints">내 포인트</string>
+    <string name="howItWorks">이용 방법</string>
+    <string name="shareYourReferral">친구에게 초대 링크를 공유하세요</string>
+    <string name="friendsEarn">친구 거래 시 포인트 적립</string>
+    <string name="youGetCommission">포인트로 보상 교환</string>
+    <string name="earnLoyaltyRefer">친구를 추천하면 <![CDATA[<font color="#FCD436">25%</font>]]> HABIBI 포인트 적립</string>
+    <string name="pointsEarned">적립 포인트</string>
+    <string name="friendsReferred">추천 친구 수</string>
+    <string name="scanQRcodeInvite">QR 코드로 초대</string>
+    <string name="quickQrcode">QR 코드로 간편 가입</string>
+    <string name="myReferrals">내 추천 목록</string>
+    <string name="statusLabel">상태</string>
+    <string name="networkLabel">네트워크</string>
+    <string name="timeLabel">시간</string>
+    <string name="txIDLabel">TxID</string>
+    <string name="pendingLabel">대기 중</string>
+    <string name="step1">1단계: 인증 앱을 열고 "+" 클릭</string>
+    <string name="step2">2단계: 아래 키를 입력하여 인증 코드 받기</string>
+    <string name="linkLabel">링크</string>
+    <string name="walletSecurity">지갑 보안</string>
+    <string name="iDVerification">신원 확인</string>
+    <string name="basicSettings">기본 설정</string>
+    <string name="aboutLabel">정보</string>
+
+
+</resources>

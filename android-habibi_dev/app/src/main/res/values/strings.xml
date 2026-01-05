@@ -1,0 +1,1641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="China">Chinese</string>
+    <string name="English">English</string>
+    <string name="Korean">Korean</string>
+    <string name="German">German</string>
+    <string name="French">French</string>
+    <string name="TraditionalChinese">Chinese (Traditional)</string>
+    <string name="Italian">Italian</string>
+    <string name="Spanish">Spanish</string>
+
+    <string name="app_name">HABIBI</string>
+    <string name="cancle">Cancel</string>
+    <string name="confirm">OK</string>
+    <string name="back">Back</string>
+    <string name="no_network">Network Error</string>
+    <string name="parse_error">Parse Error</string>
+    <string name="login_invalid">Login Failed</string>
+    <string name="no_data">No data</string>
+    <string name="submit">Submit</string>
+    <string name="exit_again">Click to exit</string>
+    <string name="name">Name</string>
+    <string name="new_pwd">New password</string>
+    <string name="new_pwd_shuru_signup">Input password</string>
+    <string name="new_pwd2_shuru">Input password again</string>
+    <string name="photograph">Take a picture</string>
+    <string name="success">Success</string>
+    <string name="save">Save</string>
+    <string name="Start_downloading">Start downloading,please wait...</string>
+    <string name="more">More</string>
+    <string name="index">Index</string>
+    <string name="hide">Hide</string>
+    <string name="main">Main</string>
+    <string name="child">Sub</string>
+    <string name="delete">Delete</string>
+
+    <!--权限-->
+    <string name="camera_permission">please enable camera permission</string>
+    <string name="storage_permission">Please enable storage permission</string>
+    <string name="password_realname">You need complete KYC and set fund password</string>
+    <string name="binding_phone_first">You need bind phone number first</string>
+    <string name="realname">Please complete KYC</string>
+    <string name="shangjia">Please complete merchant verification</string>
+    <string name="tishi">Please fill in all information</string>
+
+    <!--异常-->
+    <string name="Incomplete_information">Incomplete information</string>
+    <string name="xieyi">You must agree to the Terms of Use</string>
+    <string name="empty_address">Empty address</string>
+    <string name="order_details_failed">Fail to get order information, retrying...</string>
+    <string name="No_qrcode">Set QR code address first</string>
+    <string name="No_ads">Failed to load listings, retrying...</string>
+    <!--<string name="pwd_no_standard_tip">至少一个字母和数字6-20位</string>-->
+
+
+    <!--绑定手机号-->
+    <string name="nationality">Countries</string>
+    <string name="china">China</string>
+    <string name="start_bind">Start binding</string>
+
+    <!--地区选择-->
+    <string name="egional_selection">Regions</string>
+
+    <!--修改手机号-->
+    <string name="change_phone_num">Change Phone Number</string>
+    <string name="changeBindPhoneNum">Modify Phone</string>
+    <string name="changeBindPhoneNumTip">You need to complete KYC first</string>
+    <string name="receivePhoneCode">I can access my old phone number</string>
+    <string name="unReceivePhoneCode">I can\'t access my old phone number</string>
+    <string name="unReceivePhoneCodeTip">I can\'t access my old phone number, please turn to customer service</string>
+    <string name="handsetTailNumber">Last 4 digits of phone number </string>
+    <string name="receiveMessageCode"> SMS received</string>
+
+
+    <!--修改登录密码-->
+    <string name="changeLoginPassword">Change password</string>
+    <string name="changeLoginPasswordTip1">You have already linked a phone number </string>
+    <string name="changeLoginPasswordTip2">Changes saved. Please log in again.</string>
+    <string name="oldLoginPassword">Old password</string>
+    <string name="newLoginPassword">New password</string>
+    <string name="certainPassword">Confirm password</string>
+
+    <!--设置 修改资金密码-->
+    <string name="setMoneyPassword">Set fund password</string>
+    <string name="setMoneyPasswordTip">Please confirm that your environment is safe</string>
+    <string name="changeMoneyPassword">Change fund password</string>
+    <string name="oldMoneyPassword">Old fund password</string>
+    <string name="newMoneyPassword">New fund password</string>
+    <string name="certainMoneyPassword">Confirm password</string>
+
+    <!--身份认证-->
+    <string name="IdCardNumber">ID number</string>
+    <string name="Upload_success">submitted successfully</string>
+
+
+    <!--主页-->
+    <string name="home">Home</string>
+    <string name="market">Market</string>
+    <string name="transaction">Trade</string>
+    <string name="fabi2">OTC</string>
+    <string name="account">My</string>
+    <string name="four_danjia">Price</string>
+
+    <string name="dz_time">Credit time</string>
+    <string name="star_time">Start time</string>
+    <string name="end_time">End time</string>
+    <!-- <string name="cb_cbfh_yes">持币分红已返还累计</string> -->
+    <string name="jiaoyi_dui">Pair</string>
+    <string name="jiaoyi_fangxiang">direction</string>
+    <string name="jiaoyi_weituoliang">Volume</string>
+    <string name="jiaoyi_yichengjiao">Filled</string>v
+    <string name="jiaoyi_shouxufei">Fee</string>
+    <string name="login_view">Login to view</string>
+    <string name="login_assets">Total Assets (USD)</string>
+
+
+    <!--我的-->
+    <string name="not_logged_in">Not logged in</string>
+    <string name="welcome_to">Welcome to HABIBI</string>
+    <string name="my_order">Bill</string>
+    <string name="my_ads">My Ads</string>A
+    <string name="my_message">Messages</string>
+    <string name="my_entrust">Orders</string>
+    <string name="history_trust">History</string>
+    <string name="my_credit">Verification</string>
+    <string name="my_version">Version Update</string>
+    <string name="my_language">Language</string>
+    <string name="has_new_version">Update available</string>
+    <string name="my_setting">Settings</string>a
+    <string name="balance">Total（USD）</string>
+    <string name="balance_1">Assets</string>
+    <string name="balance_2">My Assets</string>
+    <string name="balance_3">Assets Bills</string>
+    <string name="my_fabi">OTC Management</string>
+    <string name="my_financial_management">Flexible Earn</string>
+    <string name="logout_confirm">Log out？</string>
+    <string name="logout_current_account">Logged out</string>
+    <!-- C2C交易(承兑商版) -->
+    <string name="ctc_title">C2C Trade</string>
+    <string name="ctc_buy_amount_tips">Please input amount to buy</string>
+    <string name="ctc_amount_tips">Amount range from 50 to 50,000</string>
+    <string name="ctc_sell_amount_tips">Please input amount to sell</string>
+
+    <!-- 平台消息-->
+    <string name="message_details">Announcement</string>
+
+    <!-- 我的推广-->
+    <string name="remark">Remark(Memo)</string>
+
+    <!-- 订单申诉-->
+    <string name="order_appeal">Appeal</string>
+    <string name="appealTip">We will deal with your appeal as soon as possible. Please be patient</string>
+    <string name="appealTip2">Briefly describe your reason for appeal (within 300 characters)</string>
+
+    <!-- 聊天-->
+    <string name="chat">Chat</string>n
+    <string name="send_chat">Send</string>
+    <string name="recently">Just now</string>
+
+    <!-- 委托-->
+    <string name="item_buy">Buy</string>
+    <string name="item_sell">Sell</string>
+    <string name="lishi">History</string>
+    <string name="current_trust">Open Orders</string>
+
+    <string name="undone">Cancelled</string>
+    <string name="traded_trade">Done</string>
+    <string name="trading">Trading</string>
+    <string name="trust_detail">Transaction details</string>
+    <string name="item_time">Data</string>
+    <string name="item_cost">Trade price</string>
+    <string name="item_number">Order amount</string>
+    <string name="item_charge">Fee</string>
+    <string name="all">All</string>
+    <string name="text_buy">Buy</string>
+    <string name="text_buy_one">Buy</string>
+    <string name="text_sale">Sell</string>
+    <string name="text_price">Current price</string>
+    <string name="text_number">Amount</string>
+    <string name="text_number2">Amount:</string>
+    <string name="text_entrust">Order amount</string>
+    <string name="text_xian_login">Please login first</string>
+    <string name="text_login_disabled">Login invalid, please retry</string>
+    <string name="text_pan">Order book</string>
+    <string name="login_entity">Please login or register first</string>
+    <string name="text_entity">No data</string>
+    <string name="text_enter_price">Please input price</string>
+    <string name="text_best_price">Will trade with the best price</string>
+    <string name="text_best_sale">Will trade with the best price</string>
+    <string name="text_best_prices">The best price</string>
+    <string name="text_used">Available</string>
+    <string name="text_sell_one">For Sell</string>
+    <string name="text_sell_two">Sell</string>
+    <string name="text_volume">Trade amount</string>
+    <string name="text_average_price">Trade price</string>
+    <string name="text_entrust_num">Order amount</string>
+    <string name="text_total_deal">Vol</string>
+    <string name="text_total_entrust">Total amount</string>
+    <string name="text_turnover">Total</string>
+    <string name="text_24_change">24H \t</string>
+    <string name="text_actual_deal">Done</string>
+    <string name="marketPrice">Market price</string>
+    <string-array name="text_type">
+        <item>Limit price</item>
+        <item>Market price</item>
+    </string-array>
+    <string-array name="text_type_array">
+        <item>Deselect</item>
+        <item>Limit Order</item>
+        <item>Market Order</item>
+    </string-array>
+    <string-array name="text_type_param">
+        <item>Deselect</item>
+        <item>LIMIT_PRICE</item>
+        <item>MARKET_PRICE</item>
+    </string-array>
+    <string-array name="text_direction">
+        <item>Deselect</item>
+        <item>Buy</item>
+        <item>Sell</item>
+    </string-array>
+    <string name="bhb_deduct">Pay fees with HAB</string>
+    <string name="dialog_cancel">Use</string>i
+    <string name="dialog_confirm">Not use</string>
+
+    <!-- 撤销-->
+    <string name="text_repeal">Undo</string>
+    <string name="text_wei_price">Price</string>
+    <string name="dialog_one_title">Comfirm undo</string>
+    <string name="dialog_one_one">Confirm order cancellation?</string>
+    <string name="dialog_one_two">Undo</string>
+    <string name="dialog_one_cancel">Cancel</string>
+    <string name="dialog_msg_one">Price:</string>
+    <string name="dialog_msg_two">Total amount:</string>
+    <string name="dialog_msg_three">Volume:</string>
+    <string name="dialog_msg_four">Direction:</string>
+    <string name="dialog_sure">Yes,I am sure</string>
+    <string name="text_sure">Sure</string>
+    <string name="dialog_two_title_buy">Buy</string>
+    <string name="dialog_two_title_sell">Sell</string>
+    <string name="dialog_three_title">Order confirm</string>
+    <string name="dialog_three_one">Purchase price</string>
+    <string name="dialog_three_two">Purchase amount</string>
+    <string name="dialog_three_three">Total purchase amount</string>
+    <string name="dialog_three_ones">Sell price</string>
+    <string name="dialog_three_twos">Sell amount</string>
+    <string name="dialog_three_threes">Total sell amount</string>
+    <string name="dialog_three_msg">Reminder: Please confirm the price before placing an order. Funds will be held in escrow after order placement. Buy with confidence.</string>
+    <!--K线图 收藏 -->
+    <string name="text_add_favorite">Add favorite</string>
+    <string name="text_add_fail">Add failed</string>
+    <string name="text_add_success">Add successfully</string>
+    <string name="text_collected">Collected</string>
+    <string name="text_cancel_fail">Cancel failed</string>
+    <string name="text_cancel_success">Cancel successfully</string>
+
+    <!--我的订单-->
+    <string name="order_done">Done</string>
+
+    <!--订单详情-->
+    <string name="orderdetail">Order details</string>
+    <string name="contact_with_me">Contact us</string>
+    <string name="order_status">Order status</string>
+    <string name="Payment_countdown">Payment countdown</string>
+    <string name="order_information">Order information</string>
+    <string name="Transaction_object">Trading partner</string>
+    <string name="Order_number">Order NO.</string>
+    <string name="transaction_price">Trading price</string>
+    <string name="transactions_Number">Trading number</string>
+    <string name="Trading_time">Trading time</string>
+    <string name="Transaction_amount">Trading amount</string>
+    <string name="payment_information">Payment information</string>
+    <string name="paymentTip">You need add account</string>
+    <string name="paymentTip2">You need add account</string>
+    <string name="paymentTip3">You need add bank account</string>
+    <string name="order_release">Release</string>
+    <string name="Payment_done">Payment completed</string>
+    <string name="Cancel_order">Cancel order</string>
+    <string name="paymentTip4">Need help with this order?</string>
+    <string name="paymentTip5">Click here to apppeal</string>
+    <string name="Download_failed">Download failed</string>
+    <string name="paymentTip6">Please input your fund password</string>
+    <string name="Warm_prompt">Reminder</string>
+    <string name="paymentTip7">You are about to cancel this order,continue?</string>
+    <string name="paymentTip8">Confirm payment made?</string>
+    <string name="paymentTip9">You are about to appeal this order,continue?</string>
+    <string name="paymentTip10">Continue</string>
+
+    <!--C2c-->
+    <string name="text_buy_coin">Buy</string>
+    <string name="text_sale_coin">Sell</string>
+    <string name="text_no_order">No data&#8230;</string>
+    <string name="text_chu_sho">Sell</string>
+    <string name="text_gou_mai">Buy</string>
+    <string name="text_much_buy">Amount you want to buy</string>
+    <string name="text_much_sale">Amount you want to sell</string>
+    <string name="text_to_login">Go to log in</string>
+    <string name="text_deal_num">"Trade Count"</string>
+    <string name="text_surplus_num">Remaining Amount</string>
+    <string name="text_quota">Limit</string>
+    <string name="text_quota2">Limit:</string>
+
+    <string name="text_app_rate">Rating</string>
+    <string name="text_deal_his">Completed trades</string>
+    <string name="text_ad_mes">Ad message:</string>
+    <string name="text_warn">Trading notice</string>
+    <string name="text_warn_one">1.Please check out the seller\'s information before the transaction.</string>
+    <string name="text_warn_two">2.Communicate through the platform and save all chat records.</string>
+    <string name="text_warn_three">For disputes, use the help option in the upper right corner of this page.</string>
+
+    <!--发布购买广告-->
+    <string name="text_ad_change">Modify the ads</string>
+    <string name="text_change">Modify</string>
+    <string name="text_ad_title">Publish buy ads</string>
+    <string name="text_ad_titles">Publish sell ads</string>
+    <string name="text_ad_select">Please choose</string>
+    <string name="text_ad_bi">Select coin</string>
+    <string name="text_ad_place">Region</string>
+    <string name="text_ad_type">Currency</string>
+    <string name="text_ad_guo">Automatically selected by region</string>
+    <string name="text_ad_price_type">Price type</string>
+    <string name="text_ad_price_one">Fixed price</string>
+    <string name="text_ad_price_two">Real-time price</string>
+    <string name="text_ad_yi_jia">Premium</string>
+    <string name="text_ad_yi_one">No premium input needed for fixed price</string>
+    <string name="text_ad_yi_two">Premium percentage based on market price</string>
+    <string name="text_ad_jiao_yi">Trading price</string>
+    <string name="text_ad_jiao_one">Please input trading price</string>
+    <string name="text_ad_jiao_two">Automatic calculation based on market price and premium</string>
+    <string name="text_ad_min">Minimum</string>
+    <string name="text_ad_min_msg">The minimum amount of each trade</string>
+    <string name="text_ad_max">Maximum</string>
+    <string name="text_ad_max_msg">The maximum amount of each trade</string>
+    <string name="text_ad_buy_num">Buy amount</string>
+    <string name="text_ad_sell_num">Sell amount</string>
+    <string name="text_ad_buy_num_msg">Trade amount</string>
+    <string name="text_ad_shou">Payment method</string>
+    <string name="text_ad_fu_time">Payment deadline</string>
+    <string name="text_ad_fu_hint">Set payment deadline</string>
+    <string name="text_ad_minu">Minutes</string>
+    <string name="text_ad_money">Fund Password</string>
+    <string name="text_ad_money_hint">Please input fund password</string>
+    <string name="text_ad_hui_fu">Auto reply</string>
+    <string name="text_ad_y">Yes</string>
+    <string name="text_ad_n">No</string>
+    <string name="text_ad_zi_dong">Auto-reply</string>
+    <string name="text_ad_zi_dong_hint">Enter auto-reply message</string>
+    <string name="text_ad">Message</string>
+    <string name="text_ad_hint">Please enter ad note</string>
+    <string name="text_fa_bu">Publish</string>
+    <string name="text_ad_fu_kuan">Please choose the method of payment</string>
+    <string name="text_ad_entity">Incomplete ad information</string>
+    <string name="minLimitTip">The minimum amount must above 100 USD</string>
+    <string name="maxLimitTip">The maximum amount must not more than</string>
+    <!--安全中心-->
+    <string name="gesturesPassword">Gesture password</string>
+    <string name="gesturesPassThirdPartTip6">Connect at least four points. Please re-enter</string>
+    <string name="gesturesPassThirdPartTip7">Please draw the gesture password again</string>
+    <string name="set_up_success">Set successfully</string>
+    <string name="Abolish_success">Cancel successfully</string>
+    <string name="Password_error">Password invalid</string>
+
+    <!--设置-->
+    <string name="language">Language settings</string>
+    <string name="feed_back">Feedback</string>
+    <string name="about_us">About Us</string>
+    <string name="simplifiedChinese">Simplified Chinese</string>
+    <string name="Japanese">Japanese</string>
+    <string name="versionUpdateTip">No need to update</string>
+    <string name="versionUpdateTip2">Do you want to update now?</string>
+    <string name="versionUpdateTip3">Download link error</string>
+    <string name="versionUpdateTip4">Downloading</string>
+    <string name="versionUpdateTip5">Downloading...</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <!--关于我们-->
+    <string name="gongsijianjie">Profile</string>
+    <string name="weixinkefu">Customer service</string>
+
+    <!--切换用户-->
+
+    <!--意见反馈-->
+    <string name="feed_message">Your opinion is very important to us!</string>
+    <string name="feed_et_hint">Leave your comments to help us do better!</string>
+    <string name="feed_et_number_email">Mobile phone number/email (optional)</string>
+
+    <!--钱包管理-->
+    <string name="detail">Detail</string>
+    <string name="searchAssets">Search coin</string>
+    <string name="hidden0Currency">Hide 0 balances</string>
+    <string name="notRaiseMoneyTip">Deposits and withdrawals currently unavailable</string>
+    <string name="availableCoin">Available</string>
+    <string name="freezeCoin">Freeze</string>
+    <string name="suocang">Pending Release</string>
+    <string name="mentionMoney">Withdraw</string>
+    <string name="chargeMoney">Deposit</string>
+    <string name="matchMoney">Match</string>
+    <string name="activityexchange">Activity exchange</string>
+    <string name="ctcbuy">OTC Buy</string>
+    <string name="ctcsell">OTC Sell</string>
+    <string name="noAddAddressTip">Please generate deposit address first</string>
+    <string name="type">Type</string>
+    <string name="amount">Amount</string>
+    <string name="poundage">Fees</string>
+    <string name="detailTableViewTip">No trade history available</string>
+    <string name="MatchAmount">Matching number</string>
+    <string name="MaxMatchAmount">Maximum matching number</string>
+    <string name="mentionMoneyAddress">Withdraw address</string>
+    <string name="top_up">Deposit</string>
+    <string name="withdrawal">Withdraw</string>
+    <string name="transfer">Transfer</string>
+    <string name="coinCurrencyTrading">Trade</string>
+    <string name="myCommunity">My community</string>
+    <string name="coinCurrency">Exchange</string>
+    <string name="FiatMoneyBuy">OTC Buy </string>
+    <string name="FiatMoneySell">OTC Sell</string>
+    <string name="activitiesReward">Activity reward</string>
+    <string name="promotionRewards">Promotion reward</string>
+    <string name="shareOutBonus">Bonus</string>
+    <string name="vote">Vote</string>
+    <string name="ArtificialTop_up">Manual Top up</string>
+
+
+    <!--充币 提币-->
+    <string name="savePhoto">Save the QR code to album</string>
+    <string name="copyAddress">Copy address</string>
+    <string name="unChargeMoneyTip1">No deposit address yet</string>
+    <string name="inputAddAdress">Input recipient address</string>
+    <string name="accountNum">Tootal receive</string>
+    <string name="addMoneyTip">The handling fee should be in</string>
+    <string name="addMoneyTip2">Minimum withdrawal quantity</string>
+
+    <!--我的广告-->
+    <string name="grounding">Listed</string>
+    <string name="shelved">Delisted</string>
+    <string name="limit">Limit</string>
+
+
+    <!--我的信息-->
+    <string name="account_settings">Account settings</string>
+    <string name="photo">Avatar</string>
+    <string name="binding_phone">Phone number</string>
+    <string name="binding_email">Email</string>
+    <string name="binding_account">Payment account</string>
+    <string name="login_password">Login Password</string>
+    <string name="capital_password">Fund password</string>
+    <string name="capital_passwordTip">input fund password</string>
+    <string name="id_credit">KYC</string>
+    <string name="bound">Modify</string>
+    <string name="bound2">Linked</string>
+    <string name="unbound">Unlink</string>
+    <string name="had_set">Modify</string>
+    <string name="not_set">Not Set</string>
+    <string name="verification">Verified</string>
+    <string name="unverified">Unverified</string>
+    <string name="creditting">Under review</string>
+    <string name="creditfail">Rejected</string>
+    <string name="ali_account">Alipay account</string>
+    <string name="weichat_account">WeChat account</string>
+    <string name="unionpay_account">Bank Account</string>
+    <string name="unionpay_accountTip">Input your bank account number</string>
+    <string name="unionpay_accountTip2">Input your bank account number again</string>
+    <string name="QRcode_for_receivables">Receive QR code</string>
+    <string name="alipay_binding">Alipay binding</string>
+    <string name="bank_card_binding">Modify account</string>
+    <string name="bank">Bank</string>
+    <string name="account_opening_branch">Bank branch</string>
+    <string name="account_opening_branchTip">Input bank branch</string>
+    <string name="confirm_cardnumber">Confirm account number</string>
+    <string name="diff_cardnumber">Account number mismatch</string>
+    <string name="weChat_binding">WeChat binding</string>
+    <string name="binding">Binding</string>
+
+    <!--<string name="ali_account_hint">请输入支付宝账号</string>
+    <string name="weichat_account_hint">请输入微信账号</string>
+    <string name="unionpay_hint">请输入支付宝账号</string>-->
+
+
+    <!--登录-->
+    <string name="login">Log in</string>
+    <string name="regist">Register</string>
+    <string name="username">Phone Number</string>
+    <string name="username_shuru">Input your phone number</string>
+    <string name="password">Password</string>
+    <string name="password_shuru">Input your password</string>
+    <string name="forgot_password">Forget password？</string>
+    <string name="goto_regist">Register now</string>
+    <string name="goto_login">Log in now</string>
+    <string name="no_zhanghao">No HABIBI account?</string>
+    <string name="yes_zhanghao">Already have an HABIBI account.</string>
+
+    <!--注册-->
+    <string name="email_sign_up">Register by email</string>
+    <string name="phone_sign_up">Register by phone</string>
+    <string name="phone_number">Phone number</string>
+    <string name="send_code">Send code</string>
+    <string name="re_send">Resend</string>
+    <string name="phone_code">OTP</string>
+    <string name="email_code">Email code</string>
+    <string name="repeat_password">Repeat password</string>
+    <string name="phone_not_correct">Invalid phone number</string>
+    <string name="phone_not_correct_email">Invalid email address</string>
+    <string name="pwd_diff">Passwords mismatch</string>
+    <string name="code">OTP</string>
+    <string name="code_shuru">Input OTP from your phone</string>
+    <string name="code_shuru_email">Input OTP from your email</string>
+    <string name="code1_shuru">Input referal code</string>
+
+
+    <!--忘记密码-->
+    <string name="email">Email</string>
+    <string name="email_retrieve">Verify by email</string>
+    <string name="phone_retrieve">Forget password</string>
+    <string name="email_diff">Invalid email address</string>
+
+
+    <!--充币-->
+    <string name="copy_success">Copied to clipboard!</string>
+    <!--关于我们-->
+    <string name="about_1">
+HABIBI is a globally leading digital asset trading platform registered in the Cayman Islands, with its core operations team based in Hong Kong. HABIBI\'s core members come from top internet and financial companies, and most are dedicated Bitcoin and blockchain believers. We firmly believe that blockchain will transform the traditional monopolistic financial system and establish a more democratic and autonomous social structure.\n</string>
+    <string name="about_2">HABIBI platform features professional financial-grade trading architecture with a proprietary high-concurrency in-memory matching engine. The platform employs a cold wallet system, multi-signature security, and advanced DDoS protection to ensure client asset safety.To help clients seize investment opportunities, HABIBI\'s customer service operates with a flat management structure and rapid response mechanism. Asset service managers are available 24/7, 365 days a year, providing deposit and withdrawal services and ensuring completion within 5 minutes.\n</string>
+    <string name="about_3">HABIBI carefully selects quality projects and provides secure and stable asset custody services. Guided by our values of Integrity, Fairness, Passion, and Openness, we are committed to creating a safe, reliable, efficient, and user-friendly ultimate exchange.Although digital assets currently exist within a small circle, we believe that assets people can fully control will become mainstream in the future. Let\'s work together and look forward to it!</string>
+
+    <string-array name="home_two_top_tab">
+        <item>Favorites</item>
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string-array name="option_top_tab">
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+        <item>Favorites</item>
+    </string-array>
+
+    <string-array name="home_six_top_tab">
+        <item>Open</item>
+        <item>Close</item>
+    </string-array>
+
+    <string-array name="home_seven_top_tab">
+        <item>History</item>
+        <item>kline</item>
+    </string-array>
+
+    <string-array name="k_line_tab">
+        <item>Timing</item>
+        <item>1 Min</item>
+        <item>5 Min</item>
+        <item>1 H</item>
+        <item>1 D</item>
+        <item>30 Min</item>
+        <item>1 Week</item>
+        <item>1 Month</item>
+    </string-array>
+
+    <string-array name="k_line_tab_new">
+        <item>Timing</item>
+        <item>5 Min</item>
+        <item>1 H</item>
+        <item>1 D</item>
+        <item>1 Min</item>
+        <item>30 Min</item>
+        <item>1 Week</item>
+        <item>1 Month</item>
+    </string-array>
+
+    <string-array name="k_line_tab_option">
+        <item>Timing</item>
+        <item>1 Min</item>
+        <item>5 Min</item>
+        <item>30 Min</item>
+        <item>1 H</item>
+        <item>1 D</item>
+    </string-array>
+
+
+    <string-array name="order_status">
+        <item>Unpaid</item>
+        <item>Paid</item>
+        <item>completed</item>
+        <item>Cancelled</item>
+        <item>Appealed</item>
+    </string-array>
+
+    <string-array name="ctc_payType">
+        <item>Bank account</item>
+        <item>Alipay account</item>
+        <item>Wechat account</item>
+    </string-array>
+
+    <string-array name="ctc_payTypeBank">
+        <item>Bank account</item>
+    </string-array>
+
+    <string-array name="bank_name">
+
+        <item>icbc</item>
+        <item>Agricultural Bank of China</item>
+        <item>China construction bank</item>
+        <item>POSTAL SAVINGS BANK OF CHINA</item>
+        <item>MERCHANTS BANK</item>
+        <item>BANK OF CHINA</item>
+        <item>BANK OF COMMUNICATIONS</item>
+        <item>CITIC BANK</item>
+        <item>HUAXIA BANK</item>
+        <item>CMBC</item>
+        <item>GUANGFA BANK</item>
+        <item>PING BANK</item>
+        <item>SOCIETE GENERALE</item>
+        <item>SHANGHAI PUDONG DEVELOPMENT BANK</item>
+        <item>ZHESHANG BANK</item>
+        <item>BOHAI BANK</item>
+        <item>HENGFENG BANK</item>
+        <item>CITIBANK</item>
+        <item>STANDARD CHARTERED BANK</item>
+        <item>HSBC</item>
+        <item>CHINA EVERBRIGHT BANK</item>
+        <item>SHANGHAI BANK</item>
+        <item>BANK OF JIANGSU</item>
+        <item>CHONGQING BANK</item>
+        <item>TIANJIN BANK</item>
+        <item>XIAMEN BANK</item>
+        <item>CITY COMMERCIAL BANK</item>
+        <item>RURAL COMMERCIAL BANK</item>
+        <item>HUISHANG BANK</item>
+    </string-array>
+
+    <string-array name="timeLimit">
+
+        <item>15 minutes</item>
+        <item>30 minutes</item>
+        <item>45 minutes</item>
+        <item>60 minutes</item>
+
+    </string-array>
+
+    <string name="bid">BUY</string>
+    <string name="number">Amount</string>
+    <string name="number2">Amount:</string>
+    <string name="price">Price</string>
+    <string name="selling">SELL</string>
+    <string name="time">Datetime</string>
+    <string name="direction">Direction</string>
+
+
+    <string-array name="k_line_depth">
+        <item name="depth">Depth</item>
+        <item name="font_kline_volume">Filled</item>
+    </string-array>
+    <string-array name="exchange_type">
+        <item name="no_select">Deselect</item>
+        <item name="top_up">Deposit</item>
+        <item name="withdrawal">Withdral</item>
+        <item name="transfer">Transfer</item>
+        <item name="coinCurrencyTrading">Spot</item>
+        <item name="FiatMoneyBuy">Buy fiat</item>
+        <item name="FiatMoneySell">Sell fiat</item>
+        <item name="activitiesReward">Activity reward</item>
+        <item name="promotionRewards">Promotion reward</item>
+        <item name="shareOutBonus">Bonus</item>
+        <item name="vote">Vote</item>
+        <item name="ArtificialTop_up">Top up</item>
+        <item name="match">Match</item>
+        <item name="Activity_buy">Activity exchange</item>
+        <item name="ctc_buy">C2C buy</item>
+        <item name="ctc_sell">C2C sell</item>
+
+        <item name="red_out">Gift-Out</item>
+        <item name="red_in">Gift-In</item>
+        <item name="withdrawcode_out">WithdrawCode Out</item>
+        <item name="withdrawcode_in">WithdrawCode In</item>
+        <item name="contract_fee">Swap fee</item>
+        <item name="contract_proit">Swap profit</item>
+        <item name="contract_loss">Swap loss</item>
+        <item name="option_fail">Option failed</item>
+        <item name="option_fee">Option fee</item>
+        <item name="option_reward">Option reward</item>
+
+        <item name="contract_award">Contract award</item>
+        <item name="level_award">Level award</item>
+        <item name="platform_fee_award">platform fee award</item>
+        <item name="second_fail">second fail</item>
+        <item name="second_reward">second reward</item>
+        <item name="finance_reward">finance reward</item>
+        <item name="pay_charge_fee">pay charge fee</item>
+        <item name="get_charge_fee">get charge fee</item>
+        <item name="auto_invest_buy">autoInvest buy</item>
+        <item name="auto_invest_sell">autoInvest sell</item>
+        <item name="locked_saving_buy">lockedSaving buy</item>
+        <item name="locked_saving_sell">lockedSaving sell</item>
+        <item name="transfer_in_coin">transfer in</item>
+        <item name="transfer_out_coin">transfer out</item>
+        <item name="transfer_in_usdt">transfer in</item>
+        <item name="transfer_out_usdt">transfer out</item>
+        <item name="transfer_in_second">transfer in</item>
+        <item name="transfer_out_second">transfer out</item>
+        <item name="transfer_in">transfer_in</item>
+        <item name="transfer_out">transfer_out</item>
+    </string-array>
+
+    <!-- TODO: 以下是新加的 -->
+
+    <!--    登录-->
+    <string name="input_account_password">Input your account password！</string>
+    <string name="login_register">Login/Register</string>
+    <!--    手势验证-->
+    <string name="hint">Tips</string>
+    <string name="forget_pwd">Forget the gesture password, you need to login again!</string>
+    <string name="go_login">To log in</string>
+    <string name="least_four_dot">Connect at least 4 points, please reenter</string>
+    <string name="pwd_ok">Password is correct</string>
+    <string name="input_gesture_pwd">Input password of the gesture</string>
+    <string name="forget_gesture_pwd">Forgot gesture password？</string>
+    <string name="open_gesture">For the security of your funds, I suggest you go to [my]->[security Settings]->[gesture password] to enable the gesture password function！</string>
+    <string name="no_hint">Not prompt</string>
+    <string name="photo_album">Choose from the album</string>
+
+    <!--    主页-->
+    <string name="Professional_contract">Professional contract</string>
+    <string name="Option_contract">Option</string>
+    <string name="option_account">Option account</string>
+    <string name="input_direction">Input direction</string>
+    <string name="input_trading">Input trading pair</string>
+    <string name="input_type">Input type</string>
+    <string name="start_stop_time">Start and end time</string>
+    <string name="reset">Reset</string>
+    <string name="questions_guides_information">Ask for help</string>
+    <string name="news_events_information">News/Events/Information</string>
+    <string name="announcement_center">Notification</string>
+    <string name="money_in_out">Fiat in/out</string>
+    <string name="up_announcement">Gainers</string>
+    <string name="down_announcement">Losers</string>
+    <string name="FiatMoney">OTC</string>
+    <string name="input_coin">Input the currency</string>
+    <string name="stop_time_create_time">Time range refers to fee generation time</string>
+    <string name="receiving_set">Payment Settings</string>
+
+    <!--    我的-->
+    <string name="my_input_name">Enter real name</string>
+    <string name="my_input_id">Input your ID number</string>
+    <string name="my_no_uploading">Id card image</string>
+    <string name="my_no_pass">Reasons for rejection:</string>
+    <string name="tv_coins">Coin account</string>
+    <string name="tv_constract">Swap account</string>
+    <string name="tv_option">option account</string>
+
+    <string name="autonym1">Please wait for review result</string>
+    <string name="autonym2">Your KYC has been completed</string>
+    <string name="autonym3">Session expired, please log in again</string>
+    <string name="help_centre">Help</string>
+    <string name="often_issue">QA</string>
+    <string name="new_guide">Guides for users</string>
+    <string name="deal_guide">Guides of trade</string>
+    <string name="currency_data">Coin information</string>
+    <string name="market_technology">Market tech</string>
+    <string name="clause_protocol">Terms</string>
+    <string name="tv_else">Other</string>
+    <string name="bank_card_name">Bank card name</string>
+    <string name="bank_card_phone">Bank card number</string>
+
+    <string name="my_invite">My referals</string>
+    <string name="my_invite_link">My referal link</string>
+    <string name="one_friend">First</string>
+    <string name="two_friend">Second</string>
+    <string name="commission_revenue">Reward</string>
+    <string name="partnership_level">Level</string>
+    <string name="legal_coin_money">Fiat recharge</string>
+    <string name="one_message">Personal information</string>
+
+    <string name="copylink">Copy link</string>
+    <string name="saveImage">Save image</string>
+    <string name="savelocally">Saved!</string>
+
+    <!-- OTC -->
+    <string name="tv_wait_order">Pending</string>
+    <string name="tv_already_order">Accepted</string>
+    <string name="tv_now_payment">Pay now</string>
+    <string name="tv_payment">Paied</string>
+    <string name="tv_succee">Done</string>
+    <string name="tv_cancel">Canceled</string>
+    <string name="text_good">Thumbs up</string>
+    <string name="buy_usdt">Buy USDT</string>
+    <string name="sell_usdt">Sell USDT</string>
+    <string name="buy_price">Buy Price:</string>
+    <string name="buy_number">Buy amount:</string>
+    <string name="buy_type">Payment method:</string>
+    <string name="buy_money">Settlement amount:</string>
+    <string name="already_buy">Please complete the payment within 30 minutes and mark the order as "paid".</string>
+    <string name="sell_price">Sell price:</string>
+    <string name="sell_number">Sell amount:</string>
+    <string name="sell_type">Payment methods:</string>
+    <string name="deal_notice">Trading instructions</string>
+
+    <!--    订单-->
+    <string name="order_time">Order time</string>
+    <string name="settlement_amount">Total settlement amount</string>
+    <string name="Payment_receipt_account">Payment/receipt account</string>
+    <string name="gather_code">Payment QR code</string>
+    <string name="account_paid_tab">Mark as paid</string>
+    <string name="remove_order">Cancel order </string>
+    <string name="sure_order">Confirm order</string>
+    <string name="order_name">Name</string>
+    <string name="order_direction">Direction</string>
+    <string name="order_current_price">Current price</string>
+    <string name="order_transaction_mode">Trade mode</string>
+    <string name="order_count_buy">Amount</string>
+
+    <!--合约-->
+    <string name="contract">Contract</string>
+    <string name="text_open_many">Long</string>
+    <string name="text_open_null">Short</string>
+    <string name="text_flatmore">Long</string>
+    <string name="text_flatnull">Short</string>
+    <string name="text_all_model">Cross</string>
+    <string name="text_chase_model">Fixed</string>
+    <string name="text_limit_entrust">Limit price</string>
+    <string name="text_Market_entrust">Market price</string>
+    <string name="text_plan_entrust">Stop order</string>
+    <string name="text_hold">Positions</string>
+    <string name="text_current_entrust">Open orders</string>
+    <string name="text_history_entrust">History</string>
+    <string name="text_entrust_details">Details</string>
+    <string name="text_clear">Undo</string>
+    <string name="text_entrust_type">Type</string>
+    <string name="text_enter_price_constract">Open price</string>
+    <string name="text_trigger_price_constract">Trigger price</string>
+    <string name="text_transaction_price">Fill Price</string>
+    <string name="text_guarantee_money">Margin</string>
+    <string name="text_entrust_number">Amount</string>
+    <string name="text_leverage">Leverage</string>
+    <string name="text_earnings">PNL</string>
+    <string name="text_earnings_rate">ROI</string>
+    <string name="text_inventory">Position</string>
+    <string name="inventory">Position</string>
+    <string name="text_Amount">Closeable Position</string>
+    <string name="text_average_open">Open Price</string>
+    <string name="text_Current_margin">Margin</string>
+    <string name="text_margin_rate">Margin Ratio</string>
+    <string name="text_compute">PNL</string>
+    <string name="ent_status1">Pending</string>
+    <string name="ent_status2">Canceled</string>
+    <string name="ent_status3">Failed</string>
+    <string name="ent_status4">Successful</string>
+    <string name="ent_statusblast">Liquidated</string>
+    <string name="text_open_flat">Open/Close</string>
+    <string name="text_open">Open</string>
+    <string name="text_flat">Close</string>
+    <string name="buyOpenmore">Open long</string>
+    <string name="sellOpennull">Open short</string>
+    <string name="buyflatnull">Close long</string>
+    <string name="sellflatmore">Close short</string>
+    <string name="Openmore">Max. L:</string>
+    <string name="Opennull">Max. S:</string>
+    <string name="flatnull">Max(L):</string>
+    <string name="flatmore">Max(S):</string>
+    <string name="zhang">Cont</string>
+    <string name="text_limit">Limit price</string>
+    <string name="text_Market">Market price</string>
+    <string name="tv_select_condition">Select filter condition</string>
+    <string name="tv_select_start_time">Select begin time</string>
+    <string name="tv_select_finish_time">Select end time</string>
+
+    <string name="input_big_buy">Amount exceeds available!</string>
+    <string name="find_error">Exception error！</string>
+    <string name="put_list_ok">Open order successfully</string>
+    <string name="more_head">Long</string>
+    <string name="null_head">Short</string>
+    <string name="remove_entrust">Cancellation successful</string>
+    <string name="default_market">Market price by default</string>
+    <string name="input_price_number">Input price and quantity</string>
+    <string name="input_ok_buy_number">Input correct quantity</string>
+    <string name="input_ok_buy_price">Input correct buy price</string>
+    <string name="input_ok_buy_sum">Input correct buy amount</string>
+    <string name="input_ok_sell_number">Input correct amount</string>
+    <string name="input_ok_sell_price">Input correct sell price</string>
+
+
+    <string name="input_entrust_price_number">Input price and quantity</string>
+    <string name="number_big_zero">Quantity must be greater than 0</string>
+    <string name="input_ok_entrust_price">Input correct open price</string>
+    <string name="input_number">Input quantity</string>
+    <string name="entrust_num_btc">Open amount(BTC)</string>
+    <string name="entrust_ok_btc">Trade amount(BTC)</string>
+    <string name="price_btc">Price(BTC)</string>
+    <string name="number_btc">Amount(BTC)</string>
+    <string name="entrust_money">Order value</string>
+    <string name="entrust_price">Open price:</string>
+    <string name="usdt_account">USDT account</string>l
+    <string name="usable">Available:</string>
+    <string name="vendibility">Sellable:</string>
+    <string name="one_zhang">1 Cont =\t</string>
+    <string name="select_multiple">Select leverage</string>
+
+
+    <!--钱包管理-->
+    <string name="tv_bi">Select coin</string>
+    <string name="notChargeMoneyTip">Deposit temporarily unavailable</string>
+    <string name="notMentionMoneyTip">Withdraw temporarily unavailable</string>
+
+    <string name="red_out">GIFT OUT</string>
+    <string name="red_in">GIFT IN</string>
+    <string name="withdrawcode_out">Withdraw Code Out</string>
+    <string name="withdrawcode_in">Withdraw Code In</string>
+    <string name="contract_fee">Swap fee</string>
+    <string name="contract_proit">Swap profit</string>
+    <string name="contract_loss">Swap loss</string>
+    <string name="option_fail">Option failed</string>
+    <string name="option_fee">Option fee</string>
+    <string name="option_reward">Option reward</string>
+    <!--充币 提币-->
+    <string name="charge_record">Deposit history</string>
+    <string name="no_remark">No remark</string>
+    <string name="now_link">Conneting</string>
+    <string name="node">Node</string>
+    <string name="rush1">Minimum deposit amount</string>
+    <string name="rush2">Deposits below the minimum amount will not be credited.</string>
+    <string name="rush3">Do not deposit any other assets to this address, or they will be lost permanently.</string>
+    <string name="rush4">Deposits require network confirmations before being credited to your account.</string>
+    <string name="rush5">Your deposit address will not change frequently and can be reused. If it changes, we will notify you via website announcement or email.</string>
+    <string name="rush6">Ensure a secure environment to protect against data tampering or leakage.</string>
+    <string name="no_rush">No deposit address!</string>
+    <string name="save_ok">Save successfully</string>
+    <string name="create_rush">Generating address, please check later.</string>
+    <string name="rush_address">Address</string>
+    <string name="rush_number">Amount</string>
+    <string name="Waiting_money">Pending release</string>
+    <string name="fail">Failed</string>
+    <string name="mention_money_record">Withdraw history</string>
+    <string name="charge_money_attention">You must input Memo</string>
+    <string name="charge_money_notification">• Do not deposit any other assets to this address, or they will be lost permanently. \n• Deposits require network confirmations before being credited to your account. \n• Your deposit address will not change frequently and can be reused. If it changes, we will notify you via website announcement or email. \n• Ensure a secure environment to protect against data tampering or leakage.</string>
+    <string name="mention_money_time">Time</string>
+    <string name="mention_money_number">Amount</string>
+
+    <string name="contract_award">Contract </string>
+    <string name="level_award">Peer Reward</string>
+    <string name="platform_fee_award">平台手续费收入</string>
+    <string name="second_fail">秒合约失败</string>
+    <string name="second_reward">秒合约奖金</string>
+    <string name="finance_reward">理财利息</string>
+    <string name="pay_charge_fee">支出资金费用</string>
+    <string name="get_charge_fee">获得资金费用</string>
+    <string name="auto_invest_buy">定投买入</string>
+    <string name="auto_invest_sell">定投卖出</string>
+    <string name="locked_saving_buy">购买定期</string>
+    <string name="locked_saving_sell">定期赎回</string>
+    <string name="transfer_in_coin">币本位合约划转转入</string>
+    <string name="transfer_out_coin">币本位合约划转转出</string>
+    <string name="transfer_in_usdt">u本位合约划转转入</string>
+    <string name="transfer_out_usdt">u本位合约划转转出</string>
+    <string name="transfer_in_second">秒合约划转转入</string>
+    <string name="transfer_out_second">秒合约划转转出</string>
+    <string name="transfer_in">币币划转转入</string>
+    <string name="transfer_out">币币划转转出</string>
+
+    <!--我的信息-->
+    <string name="input_Alipay">Input Alipay account</string>
+    <string name="input_fund_pwd">Input correct fund password</string>
+    <string name="input_code">Input verification code</string>
+    <string name="input_wechat_account">Input Telegram account</string>
+    <string name="input_qq_account">Input QQ account</string>
+    <!--登录-->
+    <string name="username_shuru_regist">Input phone number</string>
+    <string name="setting_gather_type">Add a payment method with your real-name verified account.</string>
+    <!--注册-->i
+    <string name="email_shuru">Input email address</string>
+    <!--    法币-->
+    <string name="status_1">Waiting for the merchant to accept...</string>
+    <string name="status_2">The merchant has accepted the order, please pay as soon as possible</string>
+    <string name="status_3">Waiting for the merchant to release coins...</string>
+    <string name="status_4">Congratulations! The order is completed!</string>
+    <string name="status_5">The merchant has accepted the order and is making payment...</string>
+    <string name="status_6">The Merchant has paid and is releasing the coins...</string>
+    <string name="transfer_to_account">Transfer to the following merchant account</string>
+    <string name="receive">The merchant will transfer to your account below</string>
+    <string name="timed_out">Order has timed out</string>
+    <string name="time_remaining">Remaining time</string>
+    <string name="fen">Minutes</string>
+    <string name="miao">Seconds</string>
+    <string name="up_appeal">Submit appeal 30 minutes after payment</string>
+    <string name="replicated">Copied</string>
+    <string name="merchants_certification">Merchants verification</string>
+    <string name="apply_merchant">Apply to become a merchant</string>
+    <string name="publish_advertising">Publish</string>
+    <string name="recheck">Review</string>
+    <string name="legal_agreement1">I have read and agree</string>
+    <string name="legal_agreement2">Merchant Agreement</string>
+    <string name="legal_agreement3">Terms of Use</string>
+    <string name="apply_immediately">Apply now</string>
+    <string name="phone">Mobile phone</string>
+    <string name="input_phone">Input phone number</string>
+    <string name="Currency_deposit">Margin currency</string>
+    <string name="deposit_number">Margin amount</string>
+    <string name="my_asset_attest">Proof of crypto assets</string>
+    <string name="number_asset_attest">Proof of asset trading</string>
+    <string name="no_upload">Not submitted</string>
+
+    <!--    web-->
+    <string name="help">Help</string>
+    <string name="details">Details</string>
+    <string name="web_url">habibi.exchange</string>
+    <string name="web_tv1">Global Digital Asset Exchange</string>
+    <string name="web_tv2">Your Trusted Crypto Partner</string>
+    <string name="web_share">Share</string>
+
+
+    <!--我的广告-->
+    <string name="up_shelf">Listed</string>
+    <string name="down_shelf">Delisted</string>
+    <string name="Alipay">Alipay</string>
+    <string name="wechat">WeChat</string>
+    <string name="unionpay">UnionPay</string>
+    <string name="cause">Reason</string>
+    <string name="up_picture">Ensure all fields are completed and all images are uploaded</string>
+    <string name="read_agreement">Read and accept the agreement first</string>
+    <string name="message_list">Message list</string>
+
+    <!--app升级提示-->
+    <string name="up_app">\nApp Update Available.\nUpdate now to ensure optimal performance and asset security!</string>
+
+    <!--关于我们-->
+    <string name="about_title1">\nAbout HABIBI\n</string>
+    <string name="about_title2">\HABIBI Idea\n</string>
+    <string name="about_title3">\HABIBI Value and Goals\n</string>
+    <string name="about_title4">\nContract us\n</string>
+    <string name="about_email">E-mail:support@habibi.exchange</string>
+    <string name="about_gang"> Official community of HABIBI</string>
+
+    <!--    身份认证-->a
+    <string name="up_you_picture">Upload photos of your ID</string>
+    <string name="look_sample_graph">Tap to see example</string>
+
+    <!--    k线-->
+    <string name="high">High</string>
+    <string name="low">Low</string>
+
+    <string name="username_login">Username</string>
+    <string name="username_shuru_login">Input your phone number or email</string>
+
+    <string-array name="k_line_data">
+        <item>Date</item>
+        <item>Open</item>
+        <item>High</item>
+        <item>Low</item>
+        <item>Close</item>
+        <item>Change</item>
+        <item>Change%</item>
+        <item>Turnover</item>
+    </string-array>
+
+    <!--   期权 -->
+    <string name="option">Option</string>
+    <string name="text_use_balance">Avaliable balance</string>
+    <string name="text_current_delivery">Current delivery</string>
+    <string name="text_history_delivery">Historical settlement</string>
+    <string name="text_buy_up_total">Total price up</string>
+    <string name="text_buy_down_total">Total price down</string>
+    <string name="text_my_storehouse">My position</string>
+    <string name="text_look_up">Price up</string>
+    <string name="text_look_down">Price down</string>
+    <string name="text_look_up_1">Look up</string>
+    <string name="text_look_down_1">Look down</string>
+    <string name="text_open_price">Open price</string>
+    <string name="text_now_price">Curent price</string>
+    <string name="text_open_money">Bet amount</string>
+    <string name="text_forecast_direction">Direction</string>
+    <string name="text_forecast_result">Result</string>
+    <string name="text_bonuses">Reward amount</string>
+    <string name="text_open_fee">Open fee</string>
+    <string name="text_reward_fee">Reward fee</string>
+    <string name="please_select_number">Select your amount</string>
+    <string name="use_money_dissatisfy">Banlance not enough！</string>
+    <string name="nos">No.</string>
+    <string name="expect"> </string>
+    <string name="forecast_cycle">Time range:</string>
+    <string name="underway">Opening</string>
+    <string name="tv_open_time">Open time:</string>
+    <string name="tv_open_price">Open price:</string>
+    <string name="tv_buy_up_total">Buy reward pool:</string>
+    <string name="tv_receive_time">Close time:</string>
+    <string name="tv_receive_price">Close price:</string>
+    <string name="tv_buy_down_total">Sell reward pool:</string>
+
+
+    <string name="submit_ok">Submit successfully</string>
+    <string name="Account_rights">Total</string>
+    <string name="may_money">Available</string>
+    <string name="use_money">Used Margin</string>
+    <string name="freeze_money">Frozen Margin</string>
+    <string name="Wallet_Overturn">Asset transfer</string>
+    <string name="tv_record">Record</string>
+    <string name="tv_from">From</string>
+    <string name="tv_to">To</string>
+    <string name="tv_constract_account">Perpetual contract account</string>
+    <string name="tv_balance">Blance</string>
+    <string name="tv_currency">Currency</string>
+    <string name="tv_overturn_number">Transfer amount</string>
+    <string name="tv_input_overturn_number">Please input the transfer amount</string>
+    <string name="tv_overturn">Transfer</string>
+    <string name="tv_select_account">Select account</string>
+    <string name="tv_select_coin">Select currency</string>
+    <string name="tv_no_more">No more</string>
+    <string name="tv_switch_more">Please try again by switching network,or the Sytem may be in upgrating (See PC official website for upgrade progress)</string>
+    <string name="tv_no_network">The mobile phone is connectionless，please check the cell phone or switch network.</string>
+    <string name="tv_examine_network">Please check your mobile phone network</string>
+    <string name="tv_quit">Exit</string>
+    <string name="tv_visit1">Allow access to address book permissions for a better experience.</string>
+    <string name="tv_visit2">Allow camera permissions to be turned on for a better experience.</string>
+    <string name="tv_fill_number">Please input the amount</string>
+    <string name="tv_uploading">Uploaded</string>
+    <string name="tv_affirm_uploading_picture">Please confirm whether all pictures have been uploaded</string>
+    <string name="text_clear_fu_kuan">Please select the method of payment</string>
+    <string name="no_select">Cancel select</string>
+    <string name="tv_affirm">Confirm</string>
+    <string name="tv_send_ok">Send successfully</string>
+    <string name="tv_send_fail">Send Failed</string>
+    <string name="tv_need_address">This currency needs to be entered into the address Memo, please confirm!</string>
+    <string name="tv_message_deficiency">Incomplete information！</string>
+    <string name="Parse_error">Parse error</string>
+    <string name="no_choice">No choice</string>
+    <string name="constract">Perpetual</string>
+    <string name="input_remark">Please enter the Memo for withdrawal</string>
+    <string name="security_settings">Settings</string>
+    <string name="my_safety">To ensure the security of your account, you have to complete KYC</string>
+    <string name="open_access">Permission opening instructions</string>
+    <string name="open_address_access">How do I access the phone\'s address book in a contact?</string>
+    <string name="shouldfee">Fees</string>
+    <string name="discountfee">Fees Deductible</string>
+    <string name="realfee">Actual Fees</string>
+    <string name="select_currency">Please select currency</string>
+    <string name="discharged">Agree</string>
+    <string name="affirm_submit">Submit Confirm</string>
+    <string name="no_free">No optional</string>
+    <string name="now_loading">Loading...</string>
+    <string name="loading_bottom">I have a bottom line</string>
+    <string name="qr_code">QR code</string>
+    <string name="save_qr_code">Long press to save the QR code directly to the album</string>
+    <string name="now_loading_center">Loading</string>
+    <string name="Permission_not_open">Permission not enabled</string>
+    <string name="Permission_ok">Allow access to address book permissions for a better experience.</string>
+    <string name="look_setting">Check the setting method</string>
+    <string name="share_posters">Select</string>
+    <string name="posters">Please select a poster</string>
+
+    <!--   理财 -->
+    <string name="financing">financing</string>
+    <string name="perpetual">perpetual</string>
+    <string name="option_1">Option</string>
+    <string name="indemnity_rules">Indemnity rules</string>
+    <string name="position">Position</string>
+    <string name="buy_up">Price Up</string>
+    <string name="buy_down">Price Down</string>
+    <string name="order_confirmation">Order Confirmation</string>
+    <string name="name_1">Name</string>
+    <string name="direction_1">Direction</string>
+    <string name="current_price">Current Price</string>
+    <string name="trading_mode">Trading Mode</string>
+    <string name="minimum_amount_5">Minimum Amount 5</string>
+    <string name="available_quantity">Available Quantity</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="order_number">Order Number</string>
+    <string name="order_time_1">Order Time</string>
+    <string name="contract_1">Contract</string>
+    <string name="contract_direction">Direction</string>
+    <string name="quantity">Quantity</string>
+    <string name="wealth_management_account">Wealth Management Account</string>
+    <string name="select_coin">Select coin</string>
+    <string name="rate">Rate</string>
+    <string name="financing_quantity">Quantity</string>
+    <string name="financing_hint">Please enter the number of financial management</string>
+    <string name="position_record">Position Record</string>
+    <string name="close_position_record">Close Position Record</string>
+    <string name="reparation">reparation</string>
+    <string name="countdown_liquidation">Countdown to liquidation</string>
+    <string name="closseprice">ClossePrice</string>
+    <string name="profit_loss">Profit Loss</string>
+    <string name="yes_1">YES</string>
+    <string name="no_1">NO</string>
+    <string name="accumulated_interest">Accumulated interest</string>
+    <string name="Interest">Interest</string>
+    <string name="update_time">Update time</string>
+    <string name="coin">Coin</string>
+    <string name="transfer_1">Transfer</string>
+    <string name="financial_hint">Please enter the number of financial management</string>
+    <string name="close">close</string>
+    <string name="countdown">Countdown</string>
+    <string name="reparation_Time">Time</string>
+    <string name="number_single">Number</string>
+    <string name="number_hint">Please enter the quantity</string>
+    <string name="please_enter_the_invitation_code">Please enter the invitation code</string>
+    <string name="my_customer_service">My customer service</string>
+    <string name="copy_invitation_code">Copy invitation code</string>
+    <string name="option_contract_account">Second contract</string>
+    <string name="perpetual_contract_currency">Perpetual contract currency</string>
+    <string name="option_contract_currency">Second contract currency</string>
+    <string name="contract_rebate">Contract rebate</string>
+    <string name="peer_reward">Peer reward</string>
+    <string name="platform_fee_income">Platform fee income</string>
+    <string name="second_contract_failed">Second contract failed</string>
+    <string name="second_contract_bonus">Second contract bonus</string>
+    <string name="financial_interest">Financial interest</string>
+
+    <string name="second_contract">Second Future</string>
+
+    <string name="second_contract_account">Second Futures</string>
+
+
+    <string name="my_participated">I participated</string>
+    <string name="my_miner">My miner</string>
+    <string name="my_lock">My lock</string>
+    <string name="innovation_lab">Innovation Lab</string>
+    <string name="string_type">type</string>
+    <string name="subscription_unit">Subscription Unit</string>
+    <string name="subscription_num">Subscription quantity</string>
+    <string name="turnover">Turnover</string>
+    <string name="participating_currency">Participating currency</string>
+    <string name="creation_time">Creation time</string>
+    <string name="not_deployed">Not deployed</string>
+    <string name="yes_deployed">Deployed</string>
+    <string name="yes_revoked">Revoked</string>
+    <string name="pending_deal">Pending deal</string>
+    <string name="deal_done">Deal done</string>
+    <string name="first_rush">First rush</string>
+    <string name="starting_share">Starting share</string>
+    <string name="hold_positions_to_share">Hold positions to share</string>
+    <string name="free_subscription">Free subscription</string>
+    <string name="cloud_mining_machine_subscription">Cloud mining machine subscription</string>
+    <string name="lock_up">Lock up</string>
+    <string name="unknown">unknown</string>
+    <string name="mining">Mining</string>
+    <string name="string_over">over</string>
+    <string name="string_day">day</string>
+    <string name="string_day_new">/day</string>
+    <string name="output_currency">Output currency</string>
+    <string name="poroduction_cycle">Production cycle</string>
+    <string name="mining_time">Mining time</string>
+    <string name="mined_time">Mined time</string>
+    <string name="basic_capacity">Basic capacity</string>
+    <string name="actual_capacity">Actual capacity</string>
+    <string name="releasing">Releasing</string>
+    <string name="to_be_released">To be released</string>
+    <string name="release_currency">Release currency</string>
+    <string name="total_lock_up">Total lock up</string>
+    <string name="total_release_period">Total release period</string>
+    <string name="released_period">Released period</string>
+    <string name="base_release">Base release</string>
+    <string name="actual_release">Actual release</string>
+    <string name="the_production_capacity_of_this_mining">The production capacity of this mining machine can be increased by inviting friends. Every time someone is invited to exchange for the mining machine, the production capacity will increase by 1000%, and the capacity increase will be limited by 100000%.</string>
+    <string name="string_all">all</string>
+    <string name="about_to_start">About to start</string>
+    <string name="string_in_progress">in progress</string>
+    <string name="string_distributing">Distributing</string>
+    <string name="string_completed">Completed</string>
+    <string name="string_schedule">schedule</string>
+    <string name="total_activity">Total activity</string>
+    <string name="starting_time">Starting time:</string>
+    <string name="string_end_time">End Time:</string>
+    <string name="laboratory_details">Laboratory details</string>
+    <string name="string_status">state</string>
+    <string name="subscription_type">Subscription type</string>
+    <string name="release_type">Release type</string>
+    <string name="release_details">Release details</string>
+    <string name="release_ratio">Release ratio</string>
+    <string name="lock_up_threshold">Lock-up threshold</string>
+    <string name="release_multiple">Release multiple</string>
+    <string name="subscription_price">Subscription price</string>
+    <string name="activity_currency">Activity currency</string>
+    <string name="accept_currency">Accept currency</string>
+    <string name="personal_purchase_limit">Personal purchase limit</string>
+    <string name="individual_purchase_limit">Individual purchase limit</string>
+    <string name="need_first_level_friends">Need first level friends</string>
+    <string name="start_time_new">Starting time</string>
+    <string name="end_time_new">End Time</string>
+    <string name="quantity_purchased">Quantity purchased</string>
+    <string name="the_remaining_amount">The remaining amount</string>
+    <string name="my_participating_positions">My participating positions</string>
+    <string name="participate_in_thetotal">Participate in the total holdings of the event</string>
+    <string name="activities_to_be_locked">*Participate in the [holding share] type of activities to be locked until the end of the activity</string>
+
+    <string name="my_available_balance">My available balance</string>
+    <string name="participate_now">Participate now</string>
+    <string name="string_notice">Notice:</string>
+    <string name="string_notice_content">1. Submit to participate in [Position Share], [Free Subscription], [Cloud Mining Machine Subscription], [Lock Position] type activities, assets will be frozen after the event ends, unfreeze or unlock and release\n2, Participate in [Position Share], [Freedom After subscription], [cloud mining machine subscription], and [lock-up] types of activities, the user cannot cancel the application for participation\n3. If the activity is cancelled due to the project party and other force majeure factors, the original path will be returned to the frozen assets</string>
+    <string name="the_final_interpretation_right">* The final interpretation right of this event belongs to the official website of HABIBI (www.habibi.exchange)</string>
+    <string name="please_enter_the_locked_position">Please enter the locked position</string>
+    <string name="please_enter_the_exchange_amount">Please enter the exchange amount</string>
+    <string name="please_enter_the_quantity">Please enter the quantity</string>
+    <string name="quantity_cannot_be_0">Quantity cannot be 0</string>
+    <string name="insufficient_balance">Insufficient balance</string>
+    <string name="the_exchange_amount_cannot_be_minimum_exchange_amount"> The exchange amount cannot be less than the minimum exchange amount！</string>
+    <string name="cannot_be_greater_than_the_maximum_purchase_limit"> The redemption quantity cannot be greater than the maximum purchase limit！</string>
+    <string name="maximum_number_of_personal_purchase_limits"> The number of times you have participated exceeds the maximum number of personal purchase limits！</string>
+    <string name="first_online_rush_to_buy">First online (rush to buy)</string>
+    <string name="first_online_even_split">First online (even split)</string>
+    <string name="string_lock_release">Lock release</string>
+    <string name="string_equal_releasee">Equal release</string>
+    <string name="proportional_release">Proportional release</string>
+    <string name="rlease_date">Release date</string>
+    <string name="periodic_release">Periodic release</string>
+    <string name="monthly_release">Monthly release</string>
+    <string name="years_of_release">Years of release</string>
+    <string name="string_bei">Times</string>
+    <string name="currency_required_to_hold_positions">Currency required to hold positions</string>
+    <string name="string_ci">Second-rate</string>
+    <string name="string_bu_xian">Unlimited</string>
+    <string name="enter_the_number_of_locked_positions">Enter the number of locked positions</string>
+    <string name="enter_the_number_of_exchanges">Enter the number of exchanges</string>
+    <string name="enter_the_number_of_miners_purchased">Enter the number of miners purchased</string>
+    <string name="my_current_position_can_be_shared">My current position can be shared:</string>
+    <string name="please_enter_verification_code">please enter verification code</string>
+    <string name="string_miao">Second</string>
+    <string name="safety_verification">Two-Factor Authentication</string>
+    <string name="click_to_get">Click to get</string>
+    <string name="invitation_reward">Invitation reward</string>
+    <string name="string_source">source:</string>
+    <string name="direct_push">Direct push</string>
+    <string name="string_indirect">Indirect</string>
+    <string name="string_coins">Coins</string>
+    <string name="string_laboratory">laboratory</string>
+
+
+    <string name="rebate_details">Rebate details</string>
+    <string name="string_dcoin_Lab">HABIBI Lab ● Sharing innovation achievements</string>
+    <string name="open_laboratory_for_situation">A win-win open laboratory for investors, project parties, exchanges and other parties</string>
+    <string name="innovation_management">Innovation management</string>
+    <string name="currency_management">Currency management</string>
+    <string name="click_to_enter">click to enter</string>
+
+    <string name="recharge_title">%s Deposit</string>
+    <string name="recharge_address">Deposit address</string>
+    <string name="tip_recharge_change_net">Choose network</string>
+    <string name="main_net">Network</string>
+    <string name="hint_rechage_net">Choose network</string>
+    <string name="address">Address</string>
+    <string name="binance_smart_chain">No %s deposit addresses have been applied for before. Please retrieve the deposit address.</string>
+    <string name="get_address">Get address</string>
+    <string name="can_not_rechage">Suspend deposit</string>
+
+    e
+    <string name="change_net_work">Choose network</string>
+    <string name="tip_dialog_change_network">Ensure that the deposit network you select is consistent with the network you selected when withdrawing, otherwise it may result in asset loss.</string>
+    <string name="charge_tip_bottom">Min deposit: %s\nAmount less than the minimum will not be credited\nDo not deposit any other assets to this address, or they will be lost permanently.\nDeposits require network confirmations before being credited to your account.\nYour deposit address will not change frequently and can be reused. If it changes, we will notify you via website announcement or email.\nEnsure a secure environment to protect against data tampering or leakage.</string>
+    <string name="tip_qj_6">Saved successfully</string>
+    <string name="password_title">Two-Factor Authentication</string>
+    <string name="withdraw_title">%s Withdraw</string>
+    <string name="withdraw_tip_bottom">Min withdraw: %s\nIn order to ensure the safety of funds, we will manually review the withdrawal, please be patient.\nEnsure a secure environment to protect against data tampering or leakage.</string>
+    <string name="balance_get_erroe">Get balance error</string>
+    <string name="select_net_work">Choose network</string>
+    <string name="withdraw_error">Please fill in the correct amount</string>
+    <string name="min_with_draw_num">Min withdrawal%s</string>
+    <string name="max_withdraw_tip">The maximum withdrawal amount is: %s</string>
+    <string name="balance_no_enough">Insufficient balance</string>
+    <string name="permission">Failure to obtain related permissions will cause some functions to not be used normally, you need to go to the settings page to manually authorize</string>
+    <string name="souquan">To authorize</string>
+    <string name="withdraw_hint">Input amount </string>
+
+    <string name="google_verificare">Google Verification</string>
+    <string name="start_google_verificare">Turn on Google Verification</string>
+    <string name="bind_google_verificare">Bound</string>
+    <string name="unbind_google_verificare">Unbind</string>
+    <string name="string_google_code">Authenticator code</string>
+    <string name="string_input_google_code">Input Authenticator Code</string>
+    <string name="open_google_authenticator">Open your Authenticator app, click "+" and enter the key below to get verification code</string>
+    <string name="after_adding_successfully">Once added, you\'ll get a time-limited verification code to enter.</string>
+    <string name="key_is_empty">key is empty</string>
+    <string name="please_enter_your_password">Please input your password</string>
+    <string name="unbind_successfully">Unbind successfully</string>
+
+
+
+    <string-array name="contract_top_tab">
+        <item>USDT-M</item>
+        <item>COIN-M</item>
+        <item>Options</item>
+    </string-array>
+
+    <string-array name="home_two_top_tab_new">
+        <item>Favor</item>
+        <item>Spot</item>
+        <item>USDT-M</item>
+        <item>COIN-M</item>
+    </string-array>
+
+    <string-array name="home_two_top_tab_two">
+        <item>USDT</item>
+        <item>BTC</item>
+        <item>ETH</item>
+    </string-array>
+
+    <string name="string_he_yue">contract</string>
+    <string name="coin_margined_contracts">COIN-M</string>
+    <string name="coin_u_contracts">USDT-M</string>
+    <string name="string_bi_constract">Trade</string>
+    <string name="spot_account">Spot</string>
+    <string name="bibi_account">Currency account</string>
+    <string name="tv_constract_account_bi">Currency contract account</string>
+    <string name="perpetual_contract_currency_bi">currency contract currency</string>
+    <string name="funding_rate_countdown">Funding Rate/Countdown</string>
+
+    <string name="tv_contract_currency">Contract currency</string>
+    <string name="u_standard_ontract_ccount">U Standard Contract Account</string>
+    <string name="coin_margined_contract_account">Coin-margined contract account</string>
+    <string name="nation_name">US</string>
+    <string name="account_opening_bank">Please enter the account bank</string>
+    <string name="string_strong_parity">strong parity</string>
+
+    <string name="string_china">China</string>
+    <string name="safe_convenient_and_fast">Safe, convenient and fast buying and selling of digital currency</string>
+    <string name="become_a_merchant">become a merchant</string>
+    <string name="string_yue_nan">Vietnamese</string>
+    <string name="string_yin_di">Hindi</string>
+
+    <string name="flash_exchange">Convert</string>
+    <string name="string_from">From</string>
+    <string name="please_enter_the_exchange_amount_new">amount</string>
+    <string name="string_maximum">MAX</string>
+    <string name="available_assets">Available assets:</string>
+    <string name="string_to">To</string>
+    <string name="preview_redemption_results">preview </string>
+    <string name="please_select_exchange_currency">Please select convert currency</string>
+    <string name="please_select_the_currency_to_be_converted">Please select the currency to exchange</string>
+    <string name="select_currency_new">Select currency</string>
+    <string name="confirm_exchange">Confirm convert</string>
+    <string name="you_will_receive">you will receive</string>
+    <string name="string_exchange">Convert</string>
+    <string name="convert_to">Convert to</string>
+    <string name="string_rate">Rate</string>
+    <string name="please_get_a_quote_again">The quotation has expired, please get the quotation again</string>
+    <string name="refresh_reset">refresh reset</string>
+    <string name="exchange_successfully">Convert successfully</string>
+    <string name="return_to_home_page">return to home</string>
+    <string name="view_history">View History</string>
+    <string name="exchange_history">Convert history</string>
+    <string name="failed_to_get_exchange_rate">Failed to get exchange rate, please try again</string>
+    <string name="string_usd">America</string>
+    <string name="online_service">Online Service</string>
+
+    <string name="contact_the_sellor">contact the sellor</string>
+    <string name="account_login">Welcome to \nHABIBI</string>
+    <string name="please_enter_the_correct_email_account">Please enter the correct email account</string>
+
+
+
+    <string name="string_title_ding_qi">regular</string>
+    <string name="string_title_ding_tou">Fixed vote</string>
+    <string name="string_financial_management">Finance</string>
+    <string name="estimated_total_value">Estimated total value</string>
+    <string name="total_revenue">Total Return (USD)</string>
+    <string name="apply_for_wealth_management_products">Try  Products</string>
+    <string name="annualized_rate_of_return">APY</string>
+    <string name="expected_earnings">Expected earnings</string>
+    <string name="investment_cycle">investment cycle</string>
+    <string name="cumulative_investment_amount">Cumulative investment amount</string>
+    <string name="number_of_holdings">Number of holdings</string>
+    <string name="average_cost">average cost</string>
+    <string name="unrealized_profit_and_loss">unrealized profit and loss</string>
+    <string name="string_next_time">next time</string>
+    <string name="plan_start_time">plan start time</string>
+    <string name="string_every_day">every day</string>
+    <string name="string_weekly">weekly</string>
+    <string name="string_per_month">per month</string>
+    <string name="application_amount">Application Amount</string>
+    <string name="the_minimum_amount_is">The minimum amount is</string>
+    <string name="string_cycle">cycle</string>
+    <string name="string_repeat_on">repeat on</string>
+    <string name="string_local_time">local time</string>
+    <string name="your_first_scheduled_investment_will_be_at">Your first scheduled investment will be at</string>
+    <string name="string_start">start</string>
+    <string name="string_overview">Overview</string>
+    <string name="amount_of_each_fixed_investment">Amount of each fixed investment</string>
+    <string name="date_of_first_scheduled_investment">Date of first scheduled investment</string>
+    <string name="please_enter_the_application_amount">Please enter the application amount</string>
+    <string name="the_minimum_application_amount_is">The minimum application amount is</string>
+    <string name="string_duration_days">Duration (days)</string>
+    <string name="string_text_use_balance">Available Balance:</string>
+    <string name="string_annualized_new">(--%annualized)</string>
+    <string name="subscription_lower_limit">Subscription lower limit</string>
+    <string name="effective_date">effective date</string>
+    <string name="string_nian_hua">%annualized</string>
+    <string name="historical_roi">Historical ROI</string>
+    <string name="string_3_years">3 years</string>
+    <string name="string_1_years">1 year</string>
+    <string name="string_june">6 months</string>
+    <string name="string_march">3 months</string>
+    <string name="string_spot_price">spot price</string>
+    <string name="create_a_plan">Create a plan</string>
+    <string name="fixed_investment_date">Fixed investment date</string>
+    <string name="fixed_currency">Fixed currency</string>
+    <string name="fixed_investment_quantity">Fixed investment quantity</string>
+    <string name="transaction_rate">transaction rate</string>
+    <string name="periodic_details">Periodic Details</string>
+    <string name="string_term_days">Term (days)</string>
+    <string name="string_nian_hua_new">annualized</string>
+    <string name="string_value_date">value date</string>
+    <string name="string_redemption_day">redemption day</string>
+    <string name="string_interest">Interest</string>
+    <string name="history_record">history record</string>
+    <string name="string_application">apply</string>
+    <string name="string_income">income</string>
+    <!-- Permission related -->
+    <string name="camera_permission_denied">Camera permission required</string>
+    <string name="storage_permission_denied">Storage permission required</string>
+    <string name="camera_permission_permanently_denied">Camera permission required, please enable manually in settings</string>
+    <string name="storage_permission_permanently_denied">Storage permission required, please enable manually in settings</string>
+    <string name="permission_denied">Permission required</string>
+    <string name="permission_permanently_denied">Permission required, please enable in settings</string>
+
+    <!-- Camera and image processing related -->
+    <string name="camera_save_failed">Save photo failed</string>
+    <string name="take_photo_cancelled">Photo cancelled</string>
+    <string name="select_image_cancelled">Image selection cancelled</string>
+    <string name="select_image_failed">Image selection failed</string>
+    <string name="invalid_image_uri">Invalid image URI</string>
+    <string name="open_image_failed">Failed to open image</string>
+    <string name="decode_image_failed">Image decoding failed</string>
+    <string name="process_image_failed">Image processing failed</string>
+    <string name="photo_file_not_found">File not found</string>
+    <string name="photo_file_empty">File is empty, please retry</string>
+    <string name="decode_photo_failed">Photo decoding failed</string>
+    <string name="process_photo_failed">Photo processing failed</string>
+    <string name="process_photo_error">Photo processing error</string>
+    <string name="invalid_bitmap">Invalid image data</string>
+    <string name="convert_image_failed">Image conversion failed</string>
+    <string name="upload_image_error">Image upload error</string>
+    <string name="resize_photo_failed">Image resize failed</string>
+    <string name="invalid_photo_dimensions">Inappropriate photo size</string>
+    <string name="insufficient_memory">Insufficient memory, try with a photo in smaller size</string>
+    <string name="create_photo_file_failed">Failed to create photo</string>
+    <string name="create_photo_file_error">Error creating photo</string>
+    <string name="no_camera_app">No camera found</string>
+    <string name="camera_start_failed">Camera initiated failed, please try again</string>
+    <string name="library_file_exception">Image read exception</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="avatar_upload_success">Avatar uploaded successfully</string>
+    <string name="payment_method">Payment method</string>
+    <string name="add_string">Add</string>
+    <string name="confirm_string">Confirm</string>
+    <string name="all_string">All</string>
+    <string name="update_bank">Update %s</string>
+    <string name="add_bank">Add %s</string>
+    <string name="add_bank_tip">Your payment method will be displayed to others. Please ensure it is correct.</string>
+    <string name="telegram">Telegram</string>
+    <string name="fund_password">Fund password</string>
+
+    <string name="withdraw_mem">memo</string>
+    <string name="withdraw_tip">• Do not deposit any other assets to this address, or they will be lost permanently.\n
+        • Deposits require network confirmations before being credited to your account.\n
+        • Your deposit address will not change frequently and can be reused. If it changes, we will notify you via website announcement or email.\n
+        • Ensure a secure environment to protect against data tampering or leakage.
+    </string>
+    <string name="resetYourPassword">Reset Password</string>
+    <string name="heloCenter">Help Center</string>
+    <string name="oldPassword">Old password</string>
+    <string name="enterOldPassword">Input your old password</string>
+    <string name="enterNewPassword">Input your new password</string>
+    <string name="enterReNewPassword">Input your new password again</string>
+    <string name="uploadLabel">Upload</string>
+    <string name="feedImportant">It’s very important to us.</string>
+    <string name="termsService">Terms of Use</string>
+    <string name="privacyPolicy">Privacy policy</string>
+    <string name="totalAssets">Total assets</string>
+    <string name="assetsLabel">Assets</string>
+    <string name="tradingHistory">Trading history</string>
+    <string name="favorites">Favorites</string>
+    <string name="priceChange">Price change</string>
+    <string name="hotLabel">Hot</string>
+    <string name="depthLabel">Depth</string>
+    <string name="limitOrder">Limit order</string>
+    <string name="limitOrderMark">Buy or sell at a specified price or better</string>
+    <string name="marketOrder">Market order</string>
+    <string name="marketOrderMark">Promptly buy or sell at the best price in the current market</string>
+    <string name="exclusive_b">Exclusive booth</string>
+    <string name="exclusive_c">Lower handing fee</string>
+    <string name="exclusive_d">One-to-one service</string>
+    <string name="exclusiveOne">The exclusive booth of the merchant increasing the success rate of transaction</string>
+    <string name="exclusiveTwo">Experience lower handling fees for your transactions</string>
+    <string name="exclusiveThree">Enjoy dedicated one-to-one support tailored to your needs</string>
+    <string name="buyCrypto">Buy crypto</string>
+    <string name="symbolName">Name</string>
+    <string name="searchLabel">Search</string>
+    <string name="positionsLabel">Positions</string>
+    <string name="spotLabel">Spot</string>
+    <string name="convertLabel">Convert</string>
+
+
+
+    <string name="referralLabel">Referral</string>
+    <string name="myLoyaltyPoints">My Loyalty Points</string>
+    <string name="howItWorks">How it works</string>
+    <string name="shareYourReferral">Share your referral link with friends.</string>
+    <string name="friendsEarn">Earn points when your referrals trade.</string>
+    <string name="youGetCommission">Points can be redeemed for rewards.</string>
+    <string name="earnLoyaltyRefer">Earn <![CDATA[<font color="#FCD436">25%</font>]]> HABIBI loyalty points for each friend you refer.</string>
+    <string name="pointsEarned">Points earned</string>
+    <string name="friendsReferred">Friends referred</string>
+    <string name="scanQRcodeInvite">Scan QR Code to invite</string>
+    <string name="quickQrcode">Quick registration via QR code</string>
+    <string name="myReferrals">My Referrals</string>
+    <string name="statusLabel">Status</string>
+    <string name="networkLabel">Network</string>
+    <string name="timeLabel">Time</string>
+    <string name="txIDLabel">TxID</string>
+    <string name="pendingLabel">Pending</string>
+    <string name="step1">Step 1: Open your Authenticator app, click "+"</string>
+    <string name="step2">Step 2: Enter the key below to get verification code</string>
+    <string name="linkLabel">Link</string>
+    <string name="walletSecurity">Wallet Security</string>
+    <string name="iDVerification">ID Verification</string>
+    <string name="basicSettings">Basic Settings</string>
+    <string name="aboutLabel">About</string>
+
+    <string name="resetFundPassword">Reset Fund Password</string>
+    <string name="frozenLabel">Frozen</string>
+    <string name="tradesLabel">Trade(s)</string>
+    <string name="unitPrice">Unit price</string>
+    <string name="apiLabel">API</string>
+    <string name="apiManager">API Key Management</string>
+    <string name="managerYourApi">Manage Your API Access Keys</string>
+    <string name="apiEmpty">No API keys available. Click the button above to create one.</string>
+    <string name="createApi">Create API Key</string>
+    <string name="apiKey">API Key</string>
+    <string name="apiSecret">API Secret</string>
+    <string name="permissionLabel">Permission:</string>
+    <string name="permissionSettings">Permission Settings</string>
+    <string name="ipWhitelist">IP Whitelist:</string>
+    <string name="ipWhitelistOptional">IP Whitelist (Optional)</string>
+    <string name="permissionView">View - Read-Only Permission</string>
+    <string name="permissionTrade">Trade - Order Placement Permission</string>
+    <string name="permissionWithdraw">Withdraw - Token Withdrawal Permission</string>
+    <string name="addIpAddress">+ Add IP Address</string>
+    <string name="createLabel">Create</string>
+    <string name="permissionsNotNull">Permissions cannot be empty</string>
+    <string name="haveSaved">I have saved it. Close</string>
+    <string name="pleaseKeepApiSafe">⚠️ Please be sure to keep your API Secret safe. It cannot be recovered if lost!</string>
+    <string name="specialReminder">Special reminder</string>
+    <string name="makeSureYourBank">Make sure to add your bank card number for instant payments.Do not include details of other banks or payment methods. You must add payment/receipt information for these lected bank.</string>
+
+</resources>

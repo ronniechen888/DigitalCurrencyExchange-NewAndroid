@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/white"
+    android:orientation="vertical"
+    >
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="10dp"
+        android:paddingHorizontal="16dp"
+        android:gravity="center"
+        android:background="@drawable/bg_f3f5f7"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/etIp"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="@color/transparent"
+            android:gravity="center_vertical"
+            android:singleLine="true"
+            android:ellipsize="middle"
+            android:textColor="@color/color_20"
+            android:textSize="14sp"
+            android:hint="Example: 192.168.1.1"
+            />
+        <ImageView
+            android:id="@+id/imgDelete"
+            android:layout_width="@dimen/dp20"
+            android:layout_height="@dimen/dp20"
+            android:src="@drawable/icon_delete"
+            />
+    </LinearLayout>
+</LinearLayout>

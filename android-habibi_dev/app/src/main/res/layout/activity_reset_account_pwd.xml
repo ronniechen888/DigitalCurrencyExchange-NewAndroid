@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/primaryBackDark"
+    android:orientation="vertical"
+    tools:context="com.bizzan.ui.account_pwd.EditAccountPwdActivity">
+
+    <!--标题-->
+    <LinearLayout
+        android:id="@+id/llTitle"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/title_bar_height"
+        android:background="@color/primaryBackNormal"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/ibBack"
+            android:layout_width="50dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:background="@null"
+            android:scaleType="center"
+            android:src="@drawable/icon_back_gray"
+            android:visibility="visible"/>
+
+        <View
+            android:id="@+id/view_back"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:layout_gravity="center_vertical"
+            android:layout_marginLeft="16dp"
+            android:text="@string/resetFundPassword"
+            android:textColor="@color/colorPrimary"
+            android:textSize="18sp"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <TextView
+            android:layout_width="70dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:layout_gravity="center_vertical"
+            android:layout_marginRight="8dp"
+            android:gravity="center"
+            android:minWidth="48dp"
+            android:text="@string/save"
+            android:textColor="@color/text_orange"
+            android:textSize="14sp"
+            android:visibility="gone"
+            />
+
+    </LinearLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:paddingLeft="16dp"
+        android:visibility="gone">
+
+        <TextView
+            android:layout_width="88dp"
+            android:layout_height="match_parent"
+            android:gravity="center|left"
+            android:text="@string/login_password"
+            android:textColor="#444"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/etLoginPwd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#fff"
+            android:hint="@string/login_password"
+            android:inputType="textPassword"
+            android:text=""
+            android:textColor="#444"
+            android:textSize="15sp"/>
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/new_pwd"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="32dp"
+        android:textColor="@color/color_20"
+        android:textSize="12sp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/edit_e8e8e8"
+        android:layout_marginTop="8dp"
+        android:paddingRight="16dp"
+        android:layout_marginHorizontal="24dp"
+        android:gravity="center"
+        android:paddingLeft="16dp">
+        <EditText
+            android:id="@+id/etPwd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="@string/new_pwd"
+            android:inputType="textPassword"
+            android:text=""
+            android:textColorHint="@color/color_a0a0a0"
+            android:textColor="@color/color_20"
+            android:textSize="14sp"/>
+        <ImageView
+            android:id="@+id/yan"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/yan_no"
+            android:layout_marginLeft="5dp"
+            />
+
+    </LinearLayout>
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/repeat_password"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/color_20"
+        android:textSize="12sp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:background="@drawable/edit_e8e8e8"
+        android:layout_marginTop="8dp"
+        android:paddingRight="16dp"
+        android:layout_marginHorizontal="24dp"
+        android:gravity="center"
+        android:paddingLeft="16dp">
+        <EditText
+            android:id="@+id/etRepeatePwd"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:background="@null"
+            android:hint="@string/repeat_password"
+            android:inputType="textPassword"
+            android:text=""
+            android:textColorHint="@color/color_a0a0a0"
+            android:textColor="@color/color_20"
+            android:textSize="14sp"/>
+        <ImageView
+            android:id="@+id/yan1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/yan_no"
+            android:layout_marginLeft="5dp"
+            />
+
+    </LinearLayout>
+    <TextView
+        android:id="@+id/tvOPTTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/phone_code"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        android:textColor="@color/color_20"
+        android:textSize="12sp"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginHorizontal="24dp"
+        android:gravity="center"
+        >
+        <EditText
+            android:id="@+id/etCode"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_gravity="center_vertical"
+            android:layout_weight="1"
+            android:background="@drawable/bg_f3f5f7"
+            android:paddingStart="10dp"
+            android:hint="@string/code_shuru"
+            android:inputType="number"
+            android:text=""
+            android:textColorHint="@color/color_a0a0a0"
+            android:textColor="@color/color_20"
+            android:textSize="14sp"/>
+        <TextView
+            android:id="@+id/tvSend"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_marginStart="12dp"
+            android:gravity="center_vertical"
+            android:background="@drawable/bg_selector_send_code"
+            android:paddingHorizontal="26dp"
+            android:text="@string/send_code"
+            android:textColor="@drawable/selector_send_bind_phone_color"
+            android:textSize="12sp"/>
+    </LinearLayout>
+
+
+    <TextView
+        android:id="@+id/tvEdit"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="80dp"
+        android:layout_marginHorizontal="40dp"
+        android:gravity="center"
+        android:background="@drawable/btn_sharp"
+        android:text="@string/save"
+        android:textColor="@color/color_20"
+        android:textSize="14sp"
+        />
+</LinearLayout>

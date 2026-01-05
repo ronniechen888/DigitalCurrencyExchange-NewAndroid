@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    >
+    <LinearLayout
+        android:id="@+id/llTitle"
+        android:layout_width="match_parent"
+        android:layout_height="5dp"
+        android:background="@color/primaryBackNormal"
+        android:orientation="horizontal">
+
+    </LinearLayout>
+    <!--上部TAB栏-->
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp">
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tab"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@color/primaryBackNormal"
+            app:tabBackground="@null"
+            app:tabIndicatorColor="@color/text_orange"
+            android:layout_toLeftOf="@+id/tvTitleOption"
+            app:tabSelectedTextColor="@color/text_orange"
+            app:tabTextColor="@color/colorPrimary" />
+
+        <TextView
+            android:id="@+id/tvTitleOption"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:layout_alignParentRight="true"
+            android:background="@color/primaryBackNormal"
+            android:gravity="center"
+            android:text="@string/second_contract"
+            android:textColor="@color/colorPrimary"
+            android:textSize="16sp" />
+    </RelativeLayout>
+
+
+    <com.bizzan.customview.intercept.WonderfulViewPager
+        android:id="@+id/vpPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/primaryBackDark" />
+
+</LinearLayout>
